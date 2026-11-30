@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "file": "00-track-rankings.js",
+      "sha256": "a3e492bfc8d01db0bc5dc0e5fcfb22f460d5826f3e5e69445c1b78b35a896376"
+    },
+    {
+      "file": "01-core.js",
+      "sha256": "f523a8636c5bdf2e4c5d5fd20cdc2b421c94f78289360d8a8f637c72f01e99b3"
+    },
+    {
+      "file": "02-home.js",
+      "sha256": "2c8cd36c3eb6c62419440dfcad455d1f35220b6258e77b948bf50258a45b2678"
+    },
+    {
+      "file": "03-week.js",
+      "sha256": "75398f0bc541db4ca3e51f20e973d395782c4698756244f1b2c26e44c4ff3698"
+    },
+    {
+      "file": "04-map.js",
+      "sha256": "d668018c91b896165d79790ddaba59cd0131c3035a21d1b718f17fd2397eaf56"
+    },
+    {
+      "file": "05-aftermarket.js",
+      "sha256": "8177490bf72b4d1a68a8e1b4d13e16527e43d493bd4d62651d79ce8c30057f5f"
+    },
+    {
+      "file": "06-vehicle-dialog.js",
+      "sha256": "3079970e3b9fc7cf3cfc3bb9f19c6938a9bea8e072166ab1ce27ab642c8c94d7"
+    },
+    {
+      "file": "07-hero-motion.js",
+      "sha256": "09ee92b839f1798a62a9ff37bcb3bf5a09fa81f25829dbaede856853bd8640af"
+    },
+    {
+      "file": "08-liveries-rankings.js",
+      "sha256": "ba043152140f90ad532198714a143ea21d1cde9a9c73b0437e9d6ce536305068"
+    },
+    {
+      "file": "09-render-router.js",
+      "sha256": "cd1c9f5c4e5c0ff6a3349642d20547ecdcd8fd3810bee6ce3009dae9237b665b"
+    },
+    {
+      "file": "10-recommendations.js",
+      "sha256": "36d8b9b52efde33f8fa629aa0d2e5776b20d794e1e5fa350c24b9cebfac8b443"
+    },
+    {
+      "file": "11-data-loading.js",
+      "sha256": "7f19dcae7ffa29e289a3da5a7aaa6293b4f8a955b467b4e64c78fcbc2fdf6705"
+    },
+    {
+      "file": "12-start.js",
+      "sha256": "5b85de34d394c63d0f6f506c03e8116eaffd538726234ad1d63265451ace5321"
+    }
+  ]
+}

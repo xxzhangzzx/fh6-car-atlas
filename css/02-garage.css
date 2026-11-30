@@ -1,0 +1,109 @@
+/* The same controls retain their layout conventions across the garage and race pages. */
+:root {
+  --bg:#101315; --surface:#171b1e; --card:#1b2023; --line:#353c40;
+  --muted:#b7c1c5; --pink:#ff846e; --green:#84e4c2; --gold:#ffcd81;
+  --signal:#ff5138; --display:"Bahnschrift SemiCondensed","Arial Narrow","Segoe UI","Microsoft YaHei",sans-serif;
+  color:#f5f6f6;
+}
+body { background: radial-gradient(ellipse at 77% 0,#202829 0,transparent 485px),var(--bg); }
+.shell { width:min(1352px,calc(100% - 56px)); }
+.site-head { background:#101415; border-top:3px solid var(--signal); }
+.site-head > .shell { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:24px; }
+.masthead { min-height:65px; gap:13px; }
+.brand-symbol { width:43px; height:38px; border-radius:3px; background:var(--signal); color:#100d0c; font-family:var(--display); font-size:1rem; font-style:italic; font-weight:850; transform:skew(-8deg); }
+.site-title { font-family:var(--display); font-size:1.2rem; font-weight:800; }
+.site-game { font-size:.64rem; letter-spacing:.11em; }
+.masthead-tools { gap:8px; }
+.masthead-tools select,.current-link { border-radius:4px; background:var(--surface); min-height:38px; }
+.site-head:has([data-area="home"][aria-pressed="true"]) #current { display:none; }
+.primary-nav { gap:0; min-width:0; align-self:stretch; margin:0; }
+.primary-nav button { font-family:var(--display); padding:0 clamp(9px,1.3vw,18px); border-bottom:3px solid transparent; font-size:.95rem; font-weight:750; }
+.primary-nav button[aria-pressed="true"] { color:#fff; border-color:var(--signal); border-radius:0; background:linear-gradient(0deg,#ff513822,transparent 85%); }
+.workspace-heading { margin:32px 0 16px; }
+.workspace-heading h2 { font-family:var(--display); font-weight:850; letter-spacing:-.035em; }
+html[lang="en"] .workspace-heading h2,html[lang="en"] .rec-group-heading { text-transform:uppercase; }
+.toolbar { padding:12px; border-radius:7px; }
+.tabs button,.controls select,.search-main input,.search-main button { border-radius:4px; background:#202628; }
+.tabs button[aria-pressed="true"],.filter-chip { background:#ff513820; border-color:#a34d3b; color:#ffd7cc; }
+.search-main input { background:#101415; color:#f3f5f5; }
+.search-main input::placeholder { color:var(--muted); }
+.result-line { margin:14px 0; }
+.result-count,.dates { font-variant-numeric:tabular-nums; }
+.result-line .desc { color:var(--muted); font-size:.81rem; }
+.card,.guide-series-card,.guide-top { border-radius:7px; }
+.card:not(.tune-card) { transition:border-color .16s,box-shadow .16s; }
+.card:not(.tune-card):focus-within,.card:not(.tune-card):hover { border-color:#826256; }
+.car-image { background:radial-gradient(ellipse at 50% 85%,#272e32,#131719 76%); }
+.car-image.thumb img { transition:transform .2s ease-out; }
+.card:hover .car-image.thumb img { transform:scale(1.045); }
+.card .body,.roster-card .body { font-size:.89rem; }
+.card h4,.roster-name,.rec-car-name { font-weight:750; }
+.card-tag,.pi-tag,.tune-class { font-variant-numeric:tabular-nums; }
+.pi-tag,.tune-class { display:inline-flex; padding:.12em .42em; border-radius:3px; color:#ffc8a8; background:#44291f; font-family:var(--display); }
+.small-action,.tune-more,.copy-code { border-radius:4px; color:#ffb9aa; background:#202527; }
+.small-action:hover,.copy-code:hover,.tune-more:hover { background:#292e30; }
+.copy-code { border-color:transparent; color:#190e09; background:var(--pink); font-weight:800; }
+.copy-code:hover { color:#130d0a; background:#ffac98; }
+.tune-code-row { background:#101516; padding:6px 8px; margin-top:0; }
+.tune-code-row code { color:#fff; }
+.tune-note,.tune-notes,.tune-meta,.tune-rank { font-size:.8rem; }
+.source-links summary { color:var(--muted); cursor:pointer; font-size:.78rem; }
+.source-links[open] summary { margin-bottom:5px; }
+.source-links a { display:inline-flex; margin:2px 8px 2px 0; overflow-wrap:anywhere; }
+.rec-status { font-size:.73rem; }
+.rec-checked { color:var(--green); }
+.rec-body .tune-card { border:0; padding:0; background:none; }
+.rec-card .rec-car-name { font-family:var(--display); font-size:1.16rem; }
+.weekly-dashboard { margin-top:22px; }
+.weekly-banner { border-radius:8px; border-left:3px solid var(--signal); }
+.weekly-banner h2 { font-family:var(--display); font-size:clamp(2.35rem,6vw,4.8rem); font-weight:850; letter-spacing:-.04em; line-height:1.03; }
+html[lang="en"] .weekly-banner h2 { text-transform:uppercase; font-style:italic; }
+.vehicle-action { border-color:#61504a; font-weight:700; }
+.rec-car-name .vehicle-action { display:inline; padding:0; margin:0; font:inherit; color:inherit; border:0; background:none; text-align:start; }
+.rec-car-name .vehicle-action:hover { color:var(--pink); }
+.foot { padding:20px 0 34px; color:var(--muted); margin-top:44px; }
+.foot h2 { margin:0; font-family:var(--display); font-size:1rem; }
+.foot .sources { display:flex; flex-wrap:wrap; gap:7px 15px; margin:8px 0 11px; }
+.foot .sources a { margin:0; color:#dce1e3; text-decoration-color:#6d777d; }
+.foot .sources a:hover { color:var(--pink); }
+.foot summary { max-width:max-content; cursor:pointer; color:var(--muted); }
+.foot ul { margin:8px 0 0; max-width:84ch; }
+.vehicle-dialog { padding:0; background:var(--surface); }
+.vehicle-dialog .auction-dialog-header { position:sticky; z-index:5; top:0; padding:12px 16px; margin:0; background:var(--surface); border-bottom:1px solid var(--line); }
+.vehicle-dialog .auction-dialog-header h2 { min-width:0; overflow-wrap:anywhere; }
+.vehicle-dialog .auction-dialog-header form { flex:none; margin:0; }
+.vehicle-dialog .auction-dialog-header .small-action { min-width:3.6rem; white-space:nowrap; }
+.vehicle-dialog-nav { display:flex; flex-wrap:wrap; gap:6px; padding:9px 16px; margin:0; background:var(--bg); border-bottom:1px solid var(--line); }
+.vehicle-dialog-nav button[aria-pressed="true"],.vehicle-dialog-nav button[aria-selected="true"] { color:#1b100d; background:var(--pink); border-color:var(--pink); font-weight:750; }
+.vehicle-dialog-content { padding:0 16px 16px; }
+.vehicle-dialog-content .guide-detail { margin:14px 0 0; }
+.vehicle-dialog-content .guide-section { margin-top:14px; }
+@media(max-width:1040px) {
+  .site-head > .shell { gap:14px; }
+  #current { display:none; }
+}
+@media(max-width:700px) {
+  .shell { width:calc(100% - 24px); }
+  .site-head > .shell { grid-template-columns:minmax(0,1fr) auto; gap:0 10px; }
+  .masthead { min-height:56px; padding:8px 0; gap:9px; }
+  .brand-symbol { width:33px; height:32px; font-size:.85rem; }
+  .site-title { font-size:1rem; }
+  .site-game { font-size:.58rem; letter-spacing:.06em; margin-top:3px; }
+  .primary-nav { grid-column:1 / -1; grid-row:2; display:grid; grid-template-columns:.7fr 1fr 1.17fr 1.13fr .7fr; margin:0 -5px; }
+  .primary-nav button { min-height:44px; padding:3px 3px; font-size:.79rem; line-height:1.15; }
+  .masthead-tools select { max-width:115px; padding-inline:6px; min-height:36px; }
+  .workspace-heading { margin:22px 0 14px; }
+  .toolbar { padding:8px; }
+  .controls select,.search-main input,.search-main button { min-height:42px; }
+  .weekly-dashboard { margin-top:12px; }
+  .weekly-banner h2 { font-size:clamp(2rem,10vw,3.25rem); }
+  .roster-list .roster-card { grid-template-columns: minmax(76px,25%) minmax(0,1fr); }
+  .roster-list .roster-card>.car-image { height:100%; }
+  .roster-list .body { padding:9px; }
+  .vehicle-dialog { width:calc(100% - 16px); max-height:calc(100dvh - 16px); }
+  .vehicle-dialog-content { padding:0 11px 12px; }
+  .vehicle-dialog-nav { padding:8px 11px; }
+  .vehicle-dialog .small-action,.copy-code { min-height:40px; }
+}
+@media(max-width:375px) { .controls select { flex-basis:calc(50% - 3px); } }
+@media(prefers-reduced-motion:reduce) { .card,.car-image.thumb img { transition:none; } .card:hover .car-image.thumb img { transform:none; } }

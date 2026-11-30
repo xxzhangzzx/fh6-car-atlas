@@ -1,0 +1,50 @@
+@media (max-width:1040px) {
+  .map-layout { grid-template-columns:minmax(0,1fr); }
+  .map-rail { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; }
+}
+@media (max-width:760px) {
+  .map-frame { scroll-margin-block-start:143px; }
+  /* Phones: curated static crop of the season art, copy below it, no scripted motion. */
+  .week-page { margin-top:14px; gap:26px; }
+  .week-head { padding:16px 14px 14px 18px; }
+  .week-chip { flex:1 1 140px; justify-content:center; min-height:46px; }
+  .home-map { margin-top:34px; }
+  .map-head h2 { font-size:clamp(1.45rem,7vw,1.9rem); }
+  .map-frame { height:clamp(440px,calc((100vw - 24px) * 1.34),720px); }
+  .map-bar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .map-bar .small-action { justify-content:center; text-align:center; min-height:46px; }
+  .map-bar-hint { grid-column:1 / -1; margin:0; }
+  .map-layer-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .map-layer-toggle { padding-inline:7px; text-align:start; }
+  .map-layer-toggle small { margin-inline-start:auto; }
+  .map-guard-label { left:10px; right:auto; top:10px; bottom:auto; transform:none; max-width:calc(100% - 76px); }
+  .map-card { left:8px; right:8px; top:auto; bottom:8px; width:auto; display:grid; grid-template-columns:minmax(0,44%) minmax(0,1fr); align-items:center; }
+  .map-card h3 { padding:8px 52px 8px 12px; font-size:.95rem; }
+  .map-rail { grid-template-columns:minmax(0,1fr); }
+  .map-rail-link { min-height:44px; }
+}
+@media (max-width:359px) {
+}
+@media (prefers-reduced-motion:reduce) {
+}
+@media (forced-colors:active) {
+}
+.livery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:18px; align-items:start; }
+.livery-card { min-width:0; overflow:hidden; border:1px solid var(--line); border-radius:7px; background:#15191c; }
+.livery-cover { position:relative; display:grid; aspect-ratio:16/9; place-items:center; background:#22282c; color:#d9e0e3; text-decoration:none; }
+.livery-cover img { display:block; width:100%; height:100%; position:absolute; inset:0; object-fit:cover; }
+.livery-cover small { position:absolute; right:9px; bottom:8px; border-radius:3px; padding:3px 7px; background:#080b0ddf; color:white; font-size:.72rem; }
+.livery-body { display:grid; gap:12px; padding:15px; }
+.livery-body h3 { margin:0; color:#fff; font:700 1.14rem/1.25 var(--display); overflow-wrap:anywhere; }
+.livery-picker { width:100%; min-width:0; min-height:42px; padding:7px; border:1px solid var(--line); background:#111518; color:#fff; border-radius:3px; }
+.livery-name { margin:0; min-height:30px; color:#e1e7e9; font-weight:650; }
+.livery-credits { display:flex; align-items:center; flex-wrap:wrap; gap:4px 13px; color:#bbcad1; font-size:.83rem; }
+.livery-credits a { color:inherit; text-decoration:underline; text-underline-offset:2px; }
+.livery-card .tune-code-row { margin:0; }
+.livery-card .copy-code { min-height:44px; }
+.livery-more { margin-top:18px; }
+@media (max-width:700px) { .livery-picker { font-size:16px; min-height:44px; } }
+@media (min-width:701px) and (max-width:1120px) {
+  .site-head:has([data-area="liveries"]) .primary-nav button { padding-inline:6px; }
+}
+

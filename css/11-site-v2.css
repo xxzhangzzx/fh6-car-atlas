@@ -1,0 +1,7 @@
+/* Notes added by the multi-file version: lazy data loading and the last-good fallback notice. */
+.data-loading { margin:24px 0; padding:18px 16px; border:1px dashed var(--line-hi,#3a4349); border-radius:4px; color:var(--muted,#a9b3b8); font:600 .9rem/1.5 var(--mono,monospace); }
+.data-loading::before { content:""; display:inline-block; width:10px; height:10px; margin-right:10px; border-radius:50%; background:var(--signal,#ff5138); animation:data-pulse 1s ease-in-out infinite alternate; }
+@keyframes data-pulse { from { opacity:.3; } to { opacity:1; } }
+@media (prefers-reduced-motion:reduce) { .data-loading::before { animation:none; } }
+.data-fallback { margin:12px 0 0; padding:8px 12px; border:1px solid #6b5a2f; border-radius:3px; background:#1d1810; color:var(--gold,#ffc24f); font-size:.84rem; }
+.data-error { margin:24px 0; padding:16px; border:1px solid var(--signal,#ff5138); border-radius:4px; background:#2a1512; color:#fff; font-weight:700; }

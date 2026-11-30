@@ -1,0 +1,140 @@
+/* Aftermarket Cars view */
+.am-page { display:grid; gap:12px; margin-top:18px; }
+.am-head { display:grid; gap:6px; padding:14px 18px 14px 20px; border:1px solid var(--line); border-left:5px solid var(--signal); border-radius:4px; background:linear-gradient(115deg,#1a1f23,#121518 70%); }
+.am-title-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 12px; }
+.am-head h2 { margin:0; font:850 clamp(1.55rem,4vw,2.4rem)/1.1 var(--display); letter-spacing:-.02em; overflow-wrap:anywhere; }
+html[lang="en"] .am-head h2 { text-transform:uppercase; }
+.am-meta { margin:0; color:var(--muted); font:.76rem/1.5 var(--mono); }
+.am-note { margin:0; max-width:80ch; color:#cfd6d9; font-size:.84rem; line-height:1.55; }
+.am-note.is-pending { color:var(--gold); }
+.am-home { min-height:44px; display:inline-flex; align-items:center; }
+.am-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(260px,420px); gap:8px; align-items:center; }
+.am-controls input,.am-controls select,.am-tools select { min-height:44px; min-width:0; width:100%; box-sizing:border-box; padding:0 12px; color:#fff; background:#0f1316; border:1px solid var(--line-hi); border-radius:3px; font:inherit; }
+.am-stepper { display:grid; grid-template-columns:44px minmax(0,1fr) 44px; gap:6px; }
+.am-stepper .small-action,.am-step { min-height:44px; min-width:44px; padding:0; font-size:1.3rem; line-height:1; }
+.am-stepper .small-action:disabled,.am-step:disabled { opacity:.4; }
+.am-count { grid-column:1 / -1; margin:0; color:var(--muted); font-size:.78rem; }
+
+/* Wide screens: a compact site list with its own height (about 58% of the window, at most 600px) that scrolls inside and stays in view while the cars scroll. */
+.am-body { display:grid; grid-template-columns:230px minmax(0,1fr); gap:12px; align-items:start; }
+.am-side { position:sticky; top:84px; height:clamp(320px,58vh,600px); border:1px solid var(--line); border-radius:4px; background:#111416; overflow:hidden; }
+.am-site-list { position:absolute; inset:0; margin:0; padding:4px; list-style:none; overflow:auto; overscroll-behavior:contain; display:block; }
+.am-group { padding:8px 8px 3px; color:#9fd8ee; font:700 .66rem/1.3 var(--mono); letter-spacing:.06em; }
+.am-site-item { display:flex; align-items:center; justify-content:space-between; gap:8px; width:100%; min-height:34px; padding:3px 8px; color:#e3e8ea; background:transparent; border:1px solid transparent; border-radius:3px; font:inherit; font-size:.8rem; line-height:1.25; text-align:left; cursor:pointer; }
+.am-site-item:hover { background:#1a2024; }
+.am-site-item[aria-current="true"] { background:#2a1512; border-color:var(--signal); color:#fff; }
+.am-site-name { min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.am-site-count { flex:none; color:var(--muted); font:.7rem/1 var(--mono); }
+.am-panel { min-width:0; display:grid; grid-template-columns:minmax(0,1fr); gap:10px; align-content:start; }
+.am-panel-head { display:grid; gap:4px; min-width:0; padding:10px 14px; border:1px solid var(--line); border-radius:4px; background:linear-gradient(180deg,#15191c,#111416); }
+.am-top { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; }
+.am-top h3 { flex:1 1 auto; min-width:0; margin:0; padding-top:9px; font:800 1.1rem/1.3 var(--display); overflow-wrap:anywhere; }
+.am-top h3:focus-visible { outline-offset:3px; }
+.am-locate { flex:none; min-height:44px; padding-inline:10px; }
+.am-badges { display:flex; flex-wrap:wrap; gap:5px; margin:0; }
+.am-badge { display:inline-block; padding:1px 7px; border:1px solid var(--line-hi); border-radius:2px; color:#c6cdd1; font:.7rem/1.5 var(--mono); }
+.am-badge.is-featured { color:var(--gold); border-color:#775d39; }
+.am-badge.is-temp { color:#ffe3a6; border-color:#8a7a45; border-style:dashed; }
+.am-line { margin:0; color:#cfd6d9; font-size:.82rem; line-height:1.5; overflow-wrap:anywhere; }
+.am-tools { display:flex; flex-wrap:wrap; align-items:center; gap:8px; min-width:0; }
+.am-tools select { width:auto; min-width:150px; flex:1 1 150px; max-width:230px; }
+.am-bays { display:flex; flex-wrap:wrap; gap:6px; flex:1 0 100%; min-width:0; }
+.am-bay-tab,.am-toggle { min-height:44px; display:inline-flex; align-items:center; white-space:nowrap; }
+.am-bay-tab[aria-pressed="true"],.am-toggle[aria-pressed="true"] { background:var(--signal); border-color:var(--signal); color:#fff; font-weight:750; }
+
+/* Photos: one fixed-ratio frame, the whole picture is always shown (contain), never stretched or cropped. */
+.am-photo { position:relative; display:block; margin:0; aspect-ratio:16 / 9; overflow:hidden; background:#0b0e10; }
+.am-photo img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block; }
+.am-photo.is-empty { display:grid; place-items:center; color:#8f9aa0; font:.74rem/1.4 var(--mono); background:repeating-linear-gradient(135deg,#11161b 0 10px,#0d1114 10px 20px); }
+.am-photo-tag { position:absolute; left:6px; bottom:6px; max-width:calc(100% - 12px); padding:2px 7px; border-radius:2px; background:#06080ad9; color:#cfd6d9; font:700 .64rem/1.5 var(--mono); }
+.am-photo.is-aftermarket .am-photo-tag { color:#7ddf8a; box-shadow:inset 0 0 0 1px #4ea36b; }
+.am-photo.is-stock .am-photo-tag { color:#c6cdd1; box-shadow:inset 0 0 0 1px #4a545a; }
+
+/* Viewer: the selected car, large. */
+.am-viewer { min-width:0; border:1px solid var(--line-hi); border-radius:4px; background:linear-gradient(180deg,#12171a,#0d1013); overflow:hidden; }
+.am-stage-wrap { position:relative; }
+.am-stage { aspect-ratio:12 / 5; max-height:min(60vh,540px); width:100%; cursor:zoom-in; background:radial-gradient(ellipse at 50% 100%,#232a2f,#0a0d0f 78%); }
+.am-stage .am-photo-tag { left:12px; bottom:12px; padding:3px 10px; font-size:.74rem; }
+.am-zoom { position:absolute; top:10px; right:10px; z-index:2; min-height:44px; padding-inline:12px; background:#06080ad9; }
+.am-viewer-bar { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px 16px; align-items:center; padding:10px 14px 12px; border-top:1px solid var(--line); }
+.am-viewer-info { display:grid; gap:6px; min-width:0; }
+.am-viewer-name { margin:0; font:800 1.25rem/1.25 var(--display); overflow-wrap:anywhere; }
+.am-viewer-nav { display:flex; align-items:center; gap:8px; }
+.am-step-count { min-width:4.5em; color:var(--muted); font:.78rem/1.2 var(--mono); text-align:center; }
+.am-viewer-note { margin:0; padding:0 14px 10px; color:#cfd6d9; font-size:.78rem; line-height:1.5; }
+.am-viewer-note[hidden] { display:none; }
+
+/* Cars of the site: a compact grid of thumbnails, 12 per page (6 on phones). */
+.am-cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:8px; min-width:0; }
+.am-car-card { display:grid; grid-template-rows:auto 1fr; min-width:0; padding:0; color:inherit; background:linear-gradient(180deg,#15191c,#111416); border:1px solid var(--line); border-radius:4px; overflow:hidden; font:inherit; text-align:left; cursor:pointer; }
+.am-car-card:hover { border-color:#6a3d33; }
+.am-car-card.is-selected { border-color:var(--signal); box-shadow:0 0 0 1px #ff3b2b66; background:linear-gradient(180deg,#221612,#14100f); }
+.am-car-card .am-photo-tag { left:4px; bottom:4px; padding:1px 5px; font-size:.58rem; }
+.am-car-body { display:grid; gap:5px; align-content:start; padding:7px 8px 8px; min-width:0; }
+.am-car-name { font:750 .8rem/1.3 var(--display); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; overflow-wrap:anywhere; }
+.am-car-meta { display:flex; flex-wrap:wrap; gap:4px; }
+.am-chip { padding:1px 6px; border:1px solid var(--line-hi); border-radius:2px; color:#dfe5e8; font:.68rem/1.5 var(--mono); }
+.am-viewer .am-chip { font-size:.74rem; padding:1px 8px; }
+.am-chip.is-pi { color:#9fd8ee; border-color:#36505a; }
+.am-chip.is-modified { color:var(--gold); border-color:#775d39; }
+.am-chip.is-bay { color:var(--muted); }
+.am-none { grid-column:1 / -1; margin:0; padding:18px 4px; color:var(--muted); }
+.am-pager { display:grid; justify-items:center; gap:6px; }
+.am-pager-label { margin:0; color:var(--muted); font:.78rem/1.4 var(--mono); }
+.am-pager-label:focus-visible { outline-offset:3px; }
+.am-pager-row { display:grid; grid-template-columns:repeat(4,minmax(44px,64px)); gap:8px; }
+.am-pager-row .small-action { min-height:44px; padding:0; font-size:1.2rem; line-height:1; }
+.am-pager-row .small-action:disabled { opacity:.4; }
+.am-sources { padding:4px 16px; border:1px solid var(--line); border-radius:4px; background:#111416; color:var(--muted); font-size:.84rem; }
+.am-sources summary { min-height:44px; display:flex; align-items:center; cursor:pointer; }
+.am-sources[open] { padding-bottom:12px; }
+.am-source-list,.am-credit-list { margin:0 0 8px; padding:0; list-style:none; display:grid; gap:2px; }
+.am-source-list a { display:inline-flex; align-items:center; min-height:36px; overflow-wrap:anywhere; }
+.am-credit-list { max-height:220px; overflow:auto; font-size:.8rem; line-height:1.5; }
+.am-credit-list li { overflow-wrap:anywhere; }
+.am-car-card:focus-visible,.am-site-item:focus-visible,.am-stage:focus-visible { outline-offset:-2px; }
+
+/* Full-screen viewer */
+.am-lightbox { width:min(96vw,1500px); max-width:none; height:min(92dvh,920px); max-height:none; padding:0; border:1px solid var(--line-hi); border-radius:4px; background:#06080a; color:#fff; overflow:hidden; }
+.am-lightbox[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto; }
+.am-lightbox::backdrop { background:#000000e0; }
+.am-lb-bar { display:flex; align-items:center; gap:10px; padding:6px 6px 6px 14px; border-bottom:1px solid var(--line); }
+.am-lb-tag { flex:none; padding:2px 8px; border:1px solid #4a545a; border-radius:2px; color:#c6cdd1; font:700 .68rem/1.5 var(--mono); }
+.am-lb-name { flex:1 1 auto; min-width:0; font:800 1.05rem/1.3 var(--display); overflow-wrap:anywhere; }
+.am-lb-close { flex:none; min-width:44px; min-height:44px; padding:0; font-size:1.6rem; line-height:1; }
+.am-lb-scroll { display:flex; min-height:0; overflow:auto; padding:10px; background:radial-gradient(ellipse at 50% 100%,#1b2125,#06080a 75%); }
+.am-lb-photo { position:relative; margin:auto; display:block; background:transparent; }
+.am-lb-photo img { display:block; max-width:100%; max-height:calc(min(92dvh,920px) - 170px); width:auto; height:auto; object-fit:contain; cursor:zoom-in; }
+.am-lb-photo.is-actual img { max-width:none; max-height:none; cursor:zoom-out; }
+.am-lb-photo.is-empty { display:grid; place-items:center; width:min(80vw,640px); aspect-ratio:12 / 5; color:#8f9aa0; font:.8rem/1.4 var(--mono); background:repeating-linear-gradient(135deg,#11161b 0 10px,#0d1114 10px 20px); }
+.am-lb-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:8px; padding:8px; border-top:1px solid var(--line); }
+.am-lb-foot .am-step-count { flex:0 1 auto; min-width:0; max-width:46vw; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.am-lb-size { min-height:44px; padding-inline:12px; }
+@media (min-width:900px) { .am-stepper { display:none; } .am-controls { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:899px) {
+  .am-body { grid-template-columns:minmax(0,1fr); }
+  .am-side { display:none; }
+  .am-controls { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:599px) {
+  .am-head { padding:12px 12px 12px 14px; }
+  .am-stage { aspect-ratio:12 / 5; }
+  .am-zoom { top:6px; right:6px; }
+  .am-viewer-bar { grid-template-columns:minmax(0,1fr); padding:9px 12px 11px; }
+  .am-viewer-nav { justify-content:space-between; }
+  .am-viewer-name { font-size:1.05rem; }
+  .am-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .am-tools select { max-width:none; }
+  .am-bays { flex-wrap:nowrap; overflow-x:auto; margin-inline:-2px; padding:0 2px 2px; scrollbar-width:thin; }
+  .am-bay-tab { flex:none; }
+  .am-lightbox { width:100vw; height:100dvh; border:0; border-radius:0; }
+  .am-lb-photo img { max-height:calc(100dvh - 170px); }
+}
+@media (prefers-reduced-motion:reduce) { .am-car-card { transition:none; } }
+/* Seven entries in the top navigation: slightly tighter buttons so the English labels stay on one row. */
+@media (min-width:701px) { .primary-nav button { padding-inline:clamp(8px,.95vw,16px); } }
+
+.am-chip.is-pending { color:var(--muted); border-style:dashed; }
+.am-chip.is-prices { white-space:normal; overflow-wrap:anywhere; }
+.rec-more-sources { margin-top:8px; }
+.rec-more-sources .rec-evidence { color:var(--muted); }
