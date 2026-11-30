@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-11-30T00:29:38-08:00",
+  "datasets": {
+    "catalog": {
+      "file": "catalog.json",
+      "sha256": "d08cb75f64fb04106304ca73bab4fd24767ce9c4d5f9ec679c55b4725fb22420",
+      "bytes": 683211,
+      "core": true
+    },
+    "tunes": {
+      "file": "tunes.json",
+      "sha256": "2c4db398a54bcd9b3c19c233d6bce2f682043e35f53d24dd7b9aa852b2409387",
+      "bytes": 1351701,
+      "core": false
+    },
+    "recommendations": {
+      "file": "recommendations.json",
+      "sha256": "cb8eb057f0954fb233acf5aa009e2c2ead1fdf7565514721c9e8866bf0f3e6e0",
+      "bytes": 691675,
+      "core": false
+    },
+    "i18n": {
+      "file": "i18n.json",
+      "sha256": "496510d482f9af236d37bb6190cda6ef6c84d1e0e830f3709f4e58a29866db26",
+      "bytes": 464530,
+      "core": true
+    },
+    "map": {
+      "file": "map.json",
+      "sha256": "139767429fdaab0ac2c6cc511bff0060d47eb972e0178091e5cc06a0b5a6cbd8",
+      "bytes": 34603,
+      "core": true
+    },
+    "liveries": {
+      "file": "liveries.json",
+      "sha256": "e358b912210d0e96b0c4a011c99e99f66eac9d7440e53b96a2cba2a5e9533010",
+      "bytes": 1301628,
+      "core": false
+    },
+    "rankings": {
+      "file": "track-rankings.json",
+      "sha256": "728cd4b473e0096aa6c4611ca0f72732af3edc8d844579906e9697d8f001ee7d",
+      "bytes": 1074165,
+      "core": false
+    },
+    "roster": {
+      "file": "roster.json",
+      "sha256": "e00c7475cd3e567124a843042d976ae3d0c1a449fffcc1baab1f9eabc8603c52",
+      "bytes": 105009,
+      "core": true
+    }
+  }
+}

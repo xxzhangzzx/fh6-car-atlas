@@ -1,0 +1,1135 @@
+{
+ "image": {
+  "url": "https://cdn.forza.net/strapi-uploads/assets/FH_6_Map_Reveal_2160x2700_74bd92cbbc.jpg",
+  "width": 2160,
+  "height": 2700,
+  "article": "https://forza.net/news/forza-horizon-6-full-map-reveal",
+  "rules": "https://www.xbox.com/en-us/developers/rules"
+ },
+ "listBase": "https://guides4gamers.com/forza-horizon-6/pois/",
+ "chineseMap": "https://www.gamersky.com/tools/map/fh6/?ref=seo",
+ "aftermarket": "https://forzagarage.com/aftermarket/",
+ "points": [
+  {
+   "id": "aftermarket-118196",
+   "layer": "Aftermarket Cars",
+   "x": 908,
+   "y": 1360,
+   "radius": 8,
+   "spot": 118196,
+   "name": [
+    "嘉年华直线赛道北端 · 改装车位",
+    "Festival Drag Strip north end · aftermarket spot"
+   ],
+   "note": [
+    "车在地平线嘉年华直线赛道北端的停车区。",
+    "Check the parking area at the north end of the Horizon Festival drag strip."
+   ]
+  },
+  {
+   "id": "aftermarket-118290",
+   "layer": "Aftermarket Cars",
+   "x": 1054,
+   "y": 378,
+   "radius": 8,
+   "spot": 118290,
+   "name": [
+    "外山滑雪场 · 改装车位",
+    "Sotoyama Ski Resort · aftermarket spot"
+   ],
+   "note": [
+    "前往雪林越野环道赛北侧的滑雪场停车场。",
+    "Use the ski resort car park north of Snow Forest Cross Country Circuit."
+   ]
+  },
+  {
+   "id": "aftermarket-117953",
+   "layer": "Aftermarket Cars",
+   "x": 1102,
+   "y": 2198,
+   "radius": 8,
+   "spot": 117953,
+   "name": [
+    "大黑停车区 · 改装车位",
+    "Daikoku Parking Area · aftermarket spot"
+   ],
+   "note": [
+    "在大黑停车区车友会所在的停车场西侧找待售车辆。",
+    "Look for the seller on the west side of the Daikoku Car Meet parking area."
+   ]
+  },
+  {
+   "id": "aftermarket-sotoyama-scramble",
+   "layer": "Aftermarket Cars",
+   "x": 1068,
+   "y": 306,
+   "radius": 11,
+   "name": [
+    "外山争夺赛东北侧",
+    "Northeast of Sotoyama Scramble"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-venus-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 1649,
+   "y": 394,
+   "radius": 11,
+   "name": [
+    "高城 · 维纳斯短程赛东北侧",
+    "Takashiro · Northeast of Venus Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-okuibuki",
+   "layer": "Aftermarket Cars",
+   "x": 1306,
+   "y": 490,
+   "radius": 11,
+   "name": [
+    "奥伊吹停车区车友会",
+    "Okuibuki Parking Area Car Meet"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-waterfall-trail",
+   "layer": "Aftermarket Cars",
+   "x": 1071,
+   "y": 651,
+   "radius": 11,
+   "name": [
+    "瀑布小径沿线",
+    "Waterfall Trail"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-soni",
+   "layer": "Aftermarket Cars",
+   "x": 1535,
+   "y": 675,
+   "radius": 11,
+   "name": [
+    "曾尔环道赛入口",
+    "Soni Circuit entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-shikisai-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 1138,
+   "y": 807,
+   "radius": 11,
+   "name": [
+    "四季彩短程赛西南路口",
+    "Southwest junction at Shikisai Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-shikisai-no-oka",
+   "layer": "Aftermarket Cars",
+   "x": 1060,
+   "y": 928,
+   "radius": 11,
+   "name": [
+    "四季彩之丘西南侧",
+    "Southwest of Shikisai-no-Oka"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-hokubu-circuit",
+   "layer": "Aftermarket Cars",
+   "x": 1573,
+   "y": 970,
+   "radius": 11,
+   "name": [
+    "北部环道赛入口",
+    "Hokubu Circuit entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-ine",
+   "layer": "Aftermarket Cars",
+   "x": 1961,
+   "y": 1034,
+   "radius": 11,
+   "name": [
+    "伊根北端 · 海湾入口",
+    "Ine · North end by the bay entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-sunflower-farm",
+   "layer": "Aftermarket Cars",
+   "x": 1350,
+   "y": 1050,
+   "radius": 11,
+   "name": [
+    "北龙向日葵农场",
+    "Hokuryu Sunflower Farm"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-ito-trail",
+   "layer": "Aftermarket Cars",
+   "x": 1930,
+   "y": 1080,
+   "radius": 11,
+   "name": [
+    "伊东小径 · 伊根海湾南侧",
+    "Ito Trail · South end of Ine bay"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-shimanoyama-circuit",
+   "layer": "Aftermarket Cars",
+   "x": 907,
+   "y": 1122,
+   "radius": 17,
+   "slots": 2,
+   "name": [
+    "岛之山漂移环道",
+    "Shimanoyama Drift Circuit"
+   ],
+   "note": [
+    "同一环道内有 2 个车位。S5 新增的车位在场内靠近开放式车位，紧邻原车位北侧，曾轮换出现 1986 福特 F-150 XLT Lariat Forza Edition（S2 850）。",
+    "Two bays share the circuit. The Series 5 bay is inside the track by the open boxes, just north of the original bay, and has been reported to rotate the 1986 Ford F-150 XLT Lariat Forza Edition (S2 850)."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://forzahorizonwiki.com/wiki/forza-horizon-6/cars/aftermarket/shi9/",
+    "https://game.wiki/forza-horizon-6/aftermarket-cars"
+   ]
+  },
+  {
+   "id": "aftermarket-narai-juku",
+   "layer": "Aftermarket Cars",
+   "x": 466,
+   "y": 1287,
+   "radius": 11,
+   "name": [
+    "奈良井宿 · 环道赛东北侧",
+    "Narai-Juku · Northeast of the circuit"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-bamboo-forest",
+   "layer": "Aftermarket Cars",
+   "x": 1503,
+   "y": 1332,
+   "radius": 11,
+   "name": [
+    "竹林争夺赛西侧路口",
+    "West junction by Bamboo Forest Scramble"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-mountain-pass",
+   "layer": "Aftermarket Cars",
+   "x": 288,
+   "y": 1392,
+   "radius": 11,
+   "name": [
+    "山道测速区间西端",
+    "West end of Mountain Pass Speed Zone"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-airfield-trail",
+   "layer": "Aftermarket Cars",
+   "x": 1277,
+   "y": 1456,
+   "radius": 11,
+   "name": [
+    "机场小径 · 高尔夫球场",
+    "Airfield Trail · Golf course"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-motoki",
+   "layer": "Aftermarket Cars",
+   "x": 221,
+   "y": 1545,
+   "radius": 17,
+   "slots": 3,
+   "name": [
+    "Motoki 汽修店 · 地平线体育场东侧",
+    "Motoki Auto Garage · East of Horizon Stadium"
+   ],
+   "note": [
+    "同一汽修店附近有 3 个车位，可一起看。车型轮换，曾有法拉利 SF90 Stradale 和捷豹 XJ220S TWR。",
+    "Three bays share the same garage. Stock rotates, and sightings include the Ferrari SF90 Stradale and Jaguar XJ220S TWR."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://allthings.how/forza-horizon-6-aftermarket-car-locations-and-how-they-work/",
+    "https://forza.net/news/forza-horizon-6-series-5"
+   ]
+  },
+  {
+   "id": "aftermarket-minamino-highway",
+   "layer": "Aftermarket Cars",
+   "x": 1385,
+   "y": 1578,
+   "radius": 11,
+   "name": [
+    "南野 · 高速公路入口",
+    "Minamino · Highway entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-festival-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 842,
+   "y": 1653,
+   "radius": 11,
+   "name": [
+    "嘉年华短程赛西南停车区",
+    "Car park southwest of Festival Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-ito-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 1734,
+   "y": 1655,
+   "radius": 11,
+   "name": [
+    "伊东短程赛南侧停车区",
+    "Car park south of Ito Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-yuji-auto",
+   "layer": "Aftermarket Cars",
+   "x": 1158,
+   "y": 1710,
+   "radius": 11,
+   "name": [
+    "悠仁修车厂入口",
+    "Yuji Auto entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-kinkakuji-trail",
+   "layer": "Aftermarket Cars",
+   "x": 755,
+   "y": 1755,
+   "radius": 11,
+   "name": [
+    "金阁寺小径西北侧路口",
+    "Northwest junction by Kinkakuji Trail"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-shimanoyama-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 352,
+   "y": 1816,
+   "radius": 11,
+   "name": [
+    "岛之山短程赛东南侧",
+    "Southeast of Shimanoyama Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-tokyo-railway",
+   "layer": "Aftermarket Cars",
+   "x": 1165,
+   "y": 1818,
+   "radius": 11,
+   "name": [
+    "东京铁路短程赛起点附近",
+    "Near Tokyo Railway Sprint start"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-oyashirazu",
+   "layer": "Aftermarket Cars",
+   "x": 1566,
+   "y": 1825,
+   "radius": 11,
+   "name": [
+    "亲不知小径 · 东岸路边",
+    "Oyashirazu Trail · East coast roadside"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-s7-meis-house",
+   "layer": "Aftermarket Cars",
+   "x": 937,
+   "y": 1830,
+   "radius": 11,
+   "endsAt": "2026-12-03T14:30:00Z",
+   "name": [
+    "东京北郊 · 梅的家南侧",
+    "North Tokyo · South of Mei's house"
+   ],
+   "note": [
+    "第 7 赛季的限时车位，从梅的家沿路往南。玩家实测轮换包括 1999 丰田 Altezza RS200 Z Edition 和 1997 日产 Skyline GT-R V-Spec。",
+    "Series 7 temporary seller. Follow the road south from Mei's house. Player-confirmed rotations include the 1999 Toyota Altezza RS200 Z Edition and the 1997 Nissan Skyline GT-R V-Spec."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4",
+    "https://www.reddit.com/r/ForzaHorizon6/comments/1xq8ggn/how_to_get_the_altezzaskyline_trick/"
+   ]
+  },
+  {
+   "id": "aftermarket-taiyaki",
+   "layer": "Aftermarket Cars",
+   "x": 612,
+   "y": 1966,
+   "radius": 11,
+   "name": [
+    "鲷鱼烧争夺赛南侧停车区",
+    "Car park south of Taiyaki Scramble"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-sekibe",
+   "layer": "Aftermarket Cars",
+   "x": 1478,
+   "y": 2016,
+   "radius": 11,
+   "name": [
+    "石部环道赛入口",
+    "Sekibe Circuit entrance"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-nangan-day-trip",
+   "layer": "Aftermarket Cars",
+   "x": 481,
+   "y": 2025,
+   "radius": 11,
+   "name": [
+    "南岸一日游北侧 · 临海路口",
+    "Coastal junction north of Nangan Day Trip"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-legend-island",
+   "layer": "Aftermarket Cars",
+   "x": 1712,
+   "y": 2041,
+   "radius": 17,
+   "slots": 2,
+   "name": [
+    "传奇岛 · 嘉年华停车场",
+    "Legend Island Festival car park"
+   ],
+   "note": [
+    "嘉年华场地南侧有 2 个车位。进入传奇岛需要金色腕带。",
+    "Two bays beside the festival site. Reach the Gold Wristband to enter Legend Island."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://forzahorizonwiki.com/wiki/forza-horizon-6/cars/aftermarket/leg2/"
+   ]
+  },
+  {
+   "id": "aftermarket-tokyo-house",
+   "layer": "Aftermarket Cars",
+   "x": 823,
+   "y": 2086,
+   "radius": 11,
+   "name": [
+    "东京房屋南侧 · 路边停车位",
+    "Roadside parking south of Tokyo House"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-seaside-park",
+   "layer": "Aftermarket Cars",
+   "x": 1471,
+   "y": 2196,
+   "radius": 11,
+   "name": [
+    "海滨公园短程赛 · 东侧路口",
+    "Seaside Park Sprint · East junction"
+   ],
+   "note": [
+    "从传奇岛南桥往西，到短程赛东侧路口。这里曾轮换出现法拉利 SF90 Stradale、轩尼诗 Venom F5 等超跑。",
+    "From the southern Legend Island bridge, drive west to the junction east of the sprint. Sightings include the Ferrari SF90 Stradale and Hennessey Venom F5."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://game.wiki/forza-horizon-6/aftermarket-cars",
+    "https://www.reddit.com/r/ForzaHorizon6/comments/1uqlgen/is_this_the_car_a_lot_of_ppl_are_talking_about/"
+   ]
+  },
+  {
+   "id": "aftermarket-hakone",
+   "layer": "Aftermarket Cars",
+   "x": 850,
+   "y": 2332,
+   "radius": 11,
+   "name": [
+    "箱根收费公路附近",
+    "Near Hakone Turnpikes"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "aftermarket-coastline-sprint",
+   "layer": "Aftermarket Cars",
+   "x": 727,
+   "y": 2349,
+   "radius": 11,
+   "name": [
+    "海岸线短程赛附近",
+    "Near Coastline Sprint"
+   ],
+   "note": [
+    "标记根据游戏地图截图校准，靠近后查看绿色车辆图标，车型会轮换。",
+    "Position aligned from in-game screenshots. Look for the green car icon on approach. Stock rotates."
+   ],
+   "sources": [
+    "https://note.com/pony860/n/n96398fb87558",
+    "https://note.com/pony860/n/nf24498c72ba4"
+   ]
+  },
+  {
+   "id": "treasure-car-figaro",
+   "layer": "Treasure Cars",
+   "x": 990,
+   "y": 2086,
+   "car": "1991 Nissan Figaro",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/RQEqBLxoWwb5NDoqef7v7h-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-ford-gt",
+   "layer": "Treasure Cars",
+   "x": 1117,
+   "y": 2370,
+   "car": "2005 Ford GT",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/nKZTefT556cmsagYTwzWHa-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-mazda-rx7",
+   "layer": "Treasure Cars",
+   "x": 589,
+   "y": 1465,
+   "car": "1985 Mazda RX-7 GSL-SE",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/Jkk2SNFXr2A9nsjbqeHCdh-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-porsche-959",
+   "layer": "Treasure Cars",
+   "x": 491,
+   "y": 1298,
+   "car": "1987 Porsche 959",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/aYM4Gn5HPKBjeDhYqpPcNa-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-charger",
+   "layer": "Treasure Cars",
+   "x": 1270,
+   "y": 1472,
+   "car": "1969 Dodge Charger R/T",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/qTvRPGCpP92cfWinoPGoch-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-citroen-2cv",
+   "layer": "Treasure Cars",
+   "x": 1379,
+   "y": 1190,
+   "car": "1970 Citroën 2CV",
+   "photo": {
+    "url": "https://media.dotesports.com/wp-content/uploads/2026/05/fh6-citroen-2cv-treasure-car-2-1024x576.webp",
+    "source": "https://dotesports.com/forza/news/forza-horizon-6-treasure-cars",
+    "width": 1024,
+    "height": 576,
+    "credit": "Dot Esports"
+   }
+  },
+  {
+   "id": "treasure-car-nissan-safari",
+   "layer": "Treasure Cars",
+   "x": 1877,
+   "y": 1021,
+   "car": "1985 Nissan Safari Turbo",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/kSJi3MyFykZGpTb2pKuMeh-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-bmw-m1",
+   "layer": "Treasure Cars",
+   "x": 1328,
+   "y": 824,
+   "car": "1981 BMW M1",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/GttYPqQExevAx9y66AHc6a-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-lancer-evo",
+   "layer": "Treasure Cars",
+   "x": 1013,
+   "y": 641,
+   "car": "1995 Mitsubishi Lancer Evolution III GSR",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/B4F7s2as7uxmnpcGFJsMfh-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "treasure-car-stratos",
+   "layer": "Treasure Cars",
+   "x": 1314,
+   "y": 320,
+   "car": "1974 Lancia Stratos HF Stradale",
+   "photo": {
+    "url": "https://cdn.mos.cms.futurecdn.net/bLULRQDWmpVrAJg88tbJxg-970-80.jpg",
+    "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-treasure-car-locations/",
+    "width": 970,
+    "height": 546,
+    "credit": "PC Gamer"
+   }
+  },
+  {
+   "id": "barn-skyline-2000gtr",
+   "layer": "Barn Finds",
+   "x": 714,
+   "y": 2395,
+   "car": "1971 Nissan Skyline 2000GT-R",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Nissan-Skyline-2000GT-R-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-sierra-rs500",
+   "layer": "Barn Finds",
+   "x": 1362,
+   "y": 1928,
+   "car": "1987 Ford Sierra Cosworth RS500",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Ford-Sierra-Cosworth-RS500-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-911-turbo",
+   "layer": "Barn Finds",
+   "x": 878,
+   "y": 1801,
+   "car": "1982 Porsche 911 Turbo 3.3",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Porsche-911-Turbo-3.3-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-r390",
+   "layer": "Barn Finds",
+   "x": 631,
+   "y": 1783,
+   "car": "1998 Nissan R390 (GT1)",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Nissan-R390-GT1-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-nsx-r-gt",
+   "layer": "Barn Finds",
+   "x": 760,
+   "y": 1641,
+   "car": "2005 Honda NSX-R GT",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Honda-NSX-R-GT-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-montero-evolution",
+   "layer": "Barn Finds",
+   "x": 517,
+   "y": 1645,
+   "car": "1997 Mitsubishi Montero Evolution",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Mitsubishi-Montero-Evolution-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-205-turbo",
+   "layer": "Barn Finds",
+   "x": 295,
+   "y": 1338,
+   "car": "1984 Peugeot 205 Turbo 16",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Peugeot-205-Turbo-16-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-sierra-sierra-evo",
+   "layer": "Barn Finds",
+   "x": 464,
+   "y": 1275,
+   "car": "2005 Mitsubishi #1 Sierra Sierra Enterprises Lancer Evolution Time Attack",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Mitsubishi-1-Sierra-Lancer-Evolution-Time-Attack-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-pao",
+   "layer": "Barn Finds",
+   "x": 1137,
+   "y": 1371,
+   "car": "1989 Nissan PAO",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Nissan-PAO-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-diablo-sv",
+   "layer": "Barn Finds",
+   "x": 1721,
+   "y": 1429,
+   "car": "1997 Lamborghini Diablo SV",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Lamborghini-Diablo-SV-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-tomica-skyline",
+   "layer": "Barn Finds",
+   "x": 1663,
+   "y": 1323,
+   "car": "1983 Nissan #11 Tomica Skyline Turbo Super Silhouette",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Nissan-11-Tomica-Skyline-Turbo-Super-Silhouette-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-2000gt",
+   "layer": "Barn Finds",
+   "x": 1883,
+   "y": 1253,
+   "car": "1969 Toyota 2000GT",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Toyota-2000GT-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-continental",
+   "layer": "Barn Finds",
+   "x": 1094,
+   "y": 931,
+   "car": "1962 Lincoln Continental",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Lincoln-Continental-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-pennzoil-skyline",
+   "layer": "Barn Finds",
+   "x": 1094,
+   "y": 650,
+   "car": "1998 Nissan #23 Pennzoil NISMO Skyline GT-R",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Nissan-23-Pennzoil-NISMO-Skyline-GT-R-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "barn-787b",
+   "layer": "Barn Finds",
+   "x": 1451,
+   "y": 558,
+   "car": "1991 Mazda #55 Mazda 787B",
+   "photo": {
+    "url": "https://raiderking.com/wp-content/uploads/2026/05/Forza-Horizon-6-All-Barn-Finds-Cars-Locations-Mazda-55-Mazda-787B-768x432.jpg",
+    "source": "https://raiderking.com/forza-horizon-6-all-barn-finds-cars-locations-requirements/",
+    "credit": "Adrian Oprea / Raider King",
+    "width": 768,
+    "height": 432
+   }
+  },
+  {
+   "id": "region-tokyo-city",
+   "layer": "Regions",
+   "x": 975,
+   "y": 1975,
+   "radius": 220,
+   "kind": "area",
+   "name": [
+    "东京区",
+    "Tokyo City"
+   ],
+   "note": [
+    "东京城区，图上密集的城市街区。这里标出的是区域中心和大致范围，不是边界。",
+    "Tokyo City, the dense city blocks on the map. This marks the centre and rough extent of the area, not its border."
+   ]
+  }
+ ],
+ "sources": {
+  "playlist": "https://forza.net/fh6playlists",
+  "screenshots": "https://note.com/pony860/n/n96398fb87558",
+  "stock": "https://note.com/pony860/n/nf24498c72ba4",
+  "crossCheck": "https://note.com/syumarin/n/n43447ae82a11"
+ },
+ "spots": [
+  {
+   "id": 118196,
+   "place": [
+    "大谷区 · 嘉年华直线赛道",
+    "Ohtani · Festival Drag Strip"
+   ],
+   "car": "1994 Mazda MX-5 Miata Forza Edition",
+   "pi": "S2 850",
+   "recorded": "Ford Mustang '13",
+   "pointId": "aftermarket-118196",
+   "direction": [
+    "嘉年华直线赛道北端",
+    "North end of the Festival Drag Strip"
+   ]
+  },
+  {
+   "id": 118290,
+   "place": [
+    "外山区 · 外山滑雪场停车场",
+    "Sotoyama · Ski Resort parking lot"
+   ],
+   "car": "2022 Subaru BRZ Forza Edition",
+   "pi": "A 700",
+   "recorded": "#179 Hammerhead",
+   "pointId": "aftermarket-118290",
+   "direction": [
+    "雪林越野环道赛北侧的停车场",
+    "Car park north of Snow Forest Cross Country Circuit"
+   ]
+  },
+  {
+   "id": 117953,
+   "place": [
+    "东京区 · 大黑停车区",
+    "Tokyo City · Daikoku Parking Area"
+   ],
+   "car": "1973 Mazda RX-3 Forza Edition",
+   "pi": "B 600",
+   "recorded": "BMW M8 Comp",
+   "pointId": "aftermarket-117953",
+   "direction": [
+    "大黑停车区车友会的停车场",
+    "Parking lot at the Daikoku Car Meet"
+   ]
+  }
+ ]
+}
