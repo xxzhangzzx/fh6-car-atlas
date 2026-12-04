@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-29",
+ "asOf": "2026-12-03",
  "cars": [
   {
    "name": "1968 Abarth 595 esseesse",
@@ -954,6 +954,13 @@
    "backupImage": "https://forza6-db.milleni.me/img/cars/4311.webp"
   },
   {
+   "name": "1964 Datsun Baby",
+   "make": "Datsun",
+   "class": "100 D",
+   "image": "https://wikiassets.net/forza-567d92/images/c3ddb38e9e3aff91a5b4f0f1f42e94fe.webp",
+   "imageKind": "thumb"
+  },
+  {
    "name": "1969 Datsun 2000 Roadster",
    "make": "Datsun",
    "class": "323 D",
@@ -966,6 +973,13 @@
    "class": "143 D",
    "image": "https://forza6-db.milleni.me/img/cars/1104.webp",
    "imageKind": "thumb"
+  },
+  {
+   "name": "1971 Datsun #46 V-Sport 1600 WTAC",
+   "make": "Datsun",
+   "class": "835 S2",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_DAT_46_1600_WTA_71_01_16x9_WM_11a3e5409a.jpg",
+   "imageKind": "photo"
   },
   {
    "name": "1972 Datsun #269 Attacking the Clock Racing 240Z 'All Carbon Hill Climb Beast'",
@@ -1610,6 +1624,13 @@
    "class": "354 D",
    "image": "https://forza6-db.milleni.me/img/cars/2649.webp",
    "imageKind": "thumb"
+  },
+  {
+   "name": "2011 Ford F-150 SVT Raptor",
+   "make": "Ford",
+   "class": "480 C",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_FOR_SVT_Raptor_12_01_16x9_WM_8832c1e080.jpg",
+   "imageKind": "photo"
   },
   {
    "name": "2011 Ford Transit SuperSportVan",
@@ -2626,6 +2647,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "1973 Land Rover Range Rover",
+   "make": "Land Rover",
+   "class": "177 D",
+   "image": "https://wikiassets.net/forza-567d92/images/b884a7bed8d7b7d356f3516ee89f095c.webp",
+   "imageKind": "thumb"
+  },
+  {
    "name": "2015 Land Rover Range Rover Sport SVR",
    "make": "Land Rover",
    "class": "604 A",
@@ -2665,6 +2693,13 @@
    "make": "Lexus",
    "class": "592 B",
    "image": "https://forza6-db.milleni.me/img/cars/3520.webp",
+   "imageKind": "thumb"
+  },
+  {
+   "name": "2024 Lexus GX 550 Overtrail",
+   "make": "Lexus",
+   "class": "435 C",
+   "image": "https://wikiassets.net/forza-567d92/images/cb6cbc30b49077b9de3bfae16f898904.webp",
    "imageKind": "thumb"
   },
   {
@@ -2803,6 +2838,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "1986 Mazda TRMNL Racing RX-7",
+   "make": "Mazda",
+   "class": "624 A",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Car_Pass_MAZ_RX_7_Drift_86_01_16x9_WM_e37a8eceaf.jpg",
+   "imageKind": "photo"
+  },
+  {
    "name": "1990 Mazda Savanna RX-7",
    "make": "Mazda",
    "class": "451 C",
@@ -2822,6 +2864,13 @@
    "class": "548 B",
    "image": "https://forza6-db.milleni.me/img/cars/4144.webp",
    "imageKind": "thumb"
+  },
+  {
+   "name": "1993 Mazda TRMNL Racing RX-7",
+   "make": "Mazda",
+   "class": "795 S1",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_MAZ_RX_7_Drift_93_01_16x9_WM_e16f5c7536.jpg",
+   "imageKind": "photo"
   },
   {
    "name": "1994 Mazda MX-5 Miata",
@@ -3477,6 +3526,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "1996 Nissan NISMO 400R",
+   "make": "Nissan",
+   "class": "643 A",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Car_Pass_NIS_Skyline400_R_96_01_16x9_WM_14307a2059.jpg",
+   "imageKind": "photo"
+  },
+  {
    "name": "1997 Nissan Skyline GT-R V-Spec",
    "make": "Nissan",
    "class": "555 B",
@@ -3793,6 +3849,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+   "make": "Porsche",
+   "class": "605 A",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_POR_65_911_Desert_85_01_16x9_WM_e2a13bb634.jpg",
+   "imageKind": "photo"
+  },
+  {
    "name": "1989 Porsche 944 Turbo",
    "make": "Porsche",
    "class": "539 B",
@@ -4004,6 +4067,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "1968 Renault 4L Export",
+   "make": "Renault",
+   "class": "100 D",
+   "image": "https://wikiassets.net/forza-567d92/images/2da9a56d0a17d004830fc67e6fa0c8b7.webp",
+   "imageKind": "thumb"
+  },
+  {
    "name": "1980 Renault 5 Turbo",
    "make": "Renault",
    "class": "417 C",
@@ -4187,6 +4257,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "2005 Subaru Forester STi Version",
+   "make": "Subaru",
+   "class": "528 B",
+   "image": "https://wikiassets.net/forza-567d92/images/f9eb0d9b60877e67ffca12c8e5356af2.webp",
+   "imageKind": "thumb"
+  },
+  {
    "name": "2005 Subaru IMPREZA WRX STI",
    "make": "Subaru",
    "class": "570 B",
@@ -4261,6 +4338,13 @@
    "make": "Subaru",
    "class": "538 B",
    "image": "https://forza6-db.milleni.me/img/cars/3819.webp",
+   "imageKind": "thumb"
+  },
+  {
+   "name": "2024 Subaru Outback Wilderness",
+   "make": "Subaru",
+   "class": "420 C",
+   "image": "https://wikiassets.net/forza-567d92/images/fe39b518f8e5674fad66d5bcf7f3a928.webp",
    "imageKind": "thumb"
   },
   {
@@ -4435,6 +4519,13 @@
    "imageKind": "thumb"
   },
   {
+   "name": "2007 Toyota Hilux Arctic Trucks AT38",
+   "make": "Toyota",
+   "class": "362 D",
+   "image": "https://wikiassets.net/forza-567d92/images/4e21e4a4e430a57712f1ceea8d97dfc3.webp",
+   "imageKind": "thumb"
+  },
+  {
    "name": "2013 Toyota 86",
    "make": "Toyota",
    "class": "460 C",
@@ -4525,6 +4616,13 @@
    "class": "472 C",
    "image": "https://forza6-db.milleni.me/img/cars/3964.webp",
    "imageKind": "thumb"
+  },
+  {
+   "name": "2025 Toyota 4Runner TRD Pro",
+   "make": "Toyota",
+   "class": "474 C",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_TOY_4_Runner_TRD_Pro_25_02_16x9_WM_3074609820.jpg",
+   "imageKind": "photo"
   },
   {
    "name": "2025 Toyota Land Cruiser",

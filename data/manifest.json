@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-30T00:29:38-08:00",
+  "generatedAt": "2026-12-04T00:50:02+00:00",
   "datasets": {
     "catalog": {
       "file": "catalog.json",
-      "sha256": "d08cb75f64fb04106304ca73bab4fd24767ce9c4d5f9ec679c55b4725fb22420",
-      "bytes": 683211,
+      "sha256": "f0296dcf82be6cdcb422a750e6d9b1b06c44e126d54ae75070d51c8958a6bf5e",
+      "bytes": 749468,
       "core": true
     },
     "tunes": {
       "file": "tunes.json",
-      "sha256": "2c4db398a54bcd9b3c19c233d6bce2f682043e35f53d24dd7b9aa852b2409387",
-      "bytes": 1351701,
+      "sha256": "7fd8134534fd14cb71e9420dad6956cd808991eb6bbea11e755d4d47e675269b",
+      "bytes": 1354958,
       "core": false
     },
     "recommendations": {
       "file": "recommendations.json",
-      "sha256": "cb8eb057f0954fb233acf5aa009e2c2ead1fdf7565514721c9e8866bf0f3e6e0",
-      "bytes": 691675,
+      "sha256": "94c89c728cc87572d6f4e422f30eff38cee96066487358e92f7d1dc9636e3e63",
+      "bytes": 700059,
       "core": false
     },
     "i18n": {
       "file": "i18n.json",
-      "sha256": "496510d482f9af236d37bb6190cda6ef6c84d1e0e830f3709f4e58a29866db26",
-      "bytes": 464530,
+      "sha256": "cf8c8bc580fdc941d1ae04d7eb8356ad02b369edccccc77fe56a2c5835144d23",
+      "bytes": 467856,
       "core": true
     },
     "map": {
@@ -45,8 +45,8 @@
     },
     "roster": {
       "file": "roster.json",
-      "sha256": "e00c7475cd3e567124a843042d976ae3d0c1a449fffcc1baab1f9eabc8603c52",
-      "bytes": 105009,
+      "sha256": "52faa26ca844e8deabf34e59fe2b1a8c5e35b9840a13a08107007b21fcc14a94",
+      "bytes": 107832,
       "core": true
     }
   }

@@ -1,27 +1,27 @@
 {
  "weeklyTreasureChest": {
-  "id": "chest-s7-spring",
+  "id": "chest-s8-summer",
   "layer": "Treasure Chests",
-  "x": 1071,
-  "y": 2031,
-  "radius": 8,
-  "series": 7,
-  "season": "Spring",
+  "x": 136,
+  "y": 1587,
+  "radius": 7,
+  "series": 8,
+  "season": "Summer",
   "name": [
-   "东京区藏宝箱 · S7 春季",
-   "Tokyo City treasure chest · S7 Spring"
+   "霜山区藏宝箱 · S8 夏季",
+   "Shimanoyama treasure chest · S8 Summer"
   ],
   "note": [
-   "沿城市风光测速区间旁的带顶通道找宝箱，开车撞碎即可领取奖励。",
-   "Look inside the covered passage next to the City Sights Speed Zone and drive through the chest to collect the reward."
+   "在地图西侧找到雪见体育场，进入主场西侧的小型田径场，沿红色跑道找到并撞碎宝箱。",
+   "At Yukimi Stadium on the west side of the map, enter the smaller athletics track west of the main stadium and smash the chest on the red running lanes."
   ],
   "sources": [
-   "https://www.reddit.com/r/ForzaHorizon/comments/1y63d9c/spring_treasure_hunt_tokyo_city_region_series_7/",
-   "https://www.gameshedge.com/forza-horizon-6-tokyo-city-region-treasure-hunt-guide-city-life-spring/"
+   "https://www.gameshedge.com/forza-horizon-6-shimanoyama-region-treasure-hunt-guide-horizon-holidays-update/",
+   "https://www.reddit.com/r/ForzaHorizon/comments/1ybu495/comment/19tkfj7vmk4jm/"
   ],
   "photo": {
-   "url": "https://www.gameshedge.com/wp-content/uploads/2026/11/Forza-Horizon-6-Tokyo-City-Region-Treasure-Hunt-Guide-City-Life-Spring-2.jpg",
-   "source": "https://www.gameshedge.com/forza-horizon-6-tokyo-city-region-treasure-hunt-guide-city-life-spring/",
+   "url": "https://www.gameshedge.com/wp-content/uploads/2026/12/Forza-Horizon-6-Shimanoyama-Region-Treasure-Hunt-Guide-Horizon-Holidays-1.jpg",
+   "source": "https://www.gameshedge.com/forza-horizon-6-shimanoyama-region-treasure-hunt-guide-horizon-holidays-update/",
    "width": 1600,
    "height": 1000,
    "credit": "Umair Khalid · GamesHedge"
@@ -77,6 +77,21 @@
    "calendar": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S07_Reward_Car_Calendar_3840x2160_312d4fec18.jpg",
    "source": "https://forza.net/news/forza-horizon-6-series-7",
    "hero": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S07_Reward_Cars_Group_01_16x9_WM_afb936cf3b.jpg"
+  },
+  "8": {
+   "name": "地平线节日",
+   "english": "Horizon Holidays",
+   "start": "2026-12-03",
+   "calendar": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Car_Calendar_3840x2160_7a65d5dfd7.jpg",
+   "source": "https://forza.net/news/forza-horizon-6-series-8",
+   "hero": "https://cdn.forza.net/strapi-uploads/assets/large_FH_6_S08_Key_Art_3840x2160_Textless_7826f9de52.jpg"
+  },
+  "9": {
+   "name": "传奇探索家",
+   "english": "Legendary Explorers",
+   "start": "2026-12-31",
+   "calendar": "",
+   "source": "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
   }
  },
  "cars": {
@@ -389,7 +404,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/3084.webp",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "1967 Chevrolet Corvette Stingray 427": {
    "name": "1967 Chevrolet Corvette Stingray 427",
@@ -728,7 +743,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/3937.webp",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "1970 Honda S800": {
    "name": "1970 Honda S800",
@@ -985,7 +1000,7 @@
    "gameClass": "D197",
    "imageKind": "thumb",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "1977 Holden Torana A9X": {
    "name": "1977 Holden Torana A9X",
@@ -1195,7 +1210,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/3198.webp",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "1984 Ferrari 288 GTO": {
    "name": "1984 Ferrari 288 GTO",
@@ -1553,7 +1568,7 @@
   "1988 Mitsubishi Starion ESI-R": {
    "name": "1988 Mitsubishi Starion ESI-R",
    "make": "Mitsubishi",
-   "routes": "Seasonal",
+   "routes": "Seasonal, Aftermarket",
    "pack": "",
    "class": "446 C",
    "type": "Retro Sports Cars",
@@ -1565,7 +1580,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/1297.webp",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "1989 Nissan PAO": {
    "name": "1989 Nissan PAO",
@@ -2085,7 +2100,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/2794.webp",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "1993 Porsche 928 GTS": {
    "name": "1993 Porsche 928 GTS",
@@ -3029,7 +3044,7 @@
   "2006 Vauxhall Astra VXR": {
    "name": "2006 Vauxhall Astra VXR",
    "make": "Vauxhall",
-   "routes": "Seasonal",
+   "routes": "Seasonal, Aftermarket",
    "pack": "",
    "class": "512 B",
    "type": "Super Hot Hatch",
@@ -3041,7 +3056,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/278.webp",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "2007 Alfa Romeo 8C Competizione": {
    "name": "2007 Alfa Romeo 8C Competizione",
@@ -4311,7 +4326,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/2487.webp",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "2016 Jeep Trailcat": {
    "name": "2016 Jeep Trailcat",
@@ -6456,6 +6471,358 @@
    "gameDetail": null,
    "image": "https://forza6-db.milleni.me/img/cars/2574.webp",
    "gameClass": "A663",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1964 Datsun Baby": {
+   "name": "1964 Datsun Baby",
+   "make": "Datsun",
+   "routes": "Treasure",
+   "pack": "",
+   "class": "100 D",
+   "type": "Cult Cars",
+   "rarity": "",
+   "gameSource": "Treasure Cars",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/c3ddb38e9e3aff91a5b4f0f1f42e94fe.webp",
+   "gameClass": "D100",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1971 Datsun #46 V-Sport 1600 WTAC": {
+   "name": "1971 Datsun #46 V-Sport 1600 WTAC",
+   "make": "Datsun",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "835 S2",
+   "type": "Extreme Track Toys",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_DAT_46_1600_WTA_71_01_16x9_WM_11a3e5409a.jpg",
+   "gameClass": "S2835",
+   "imageKind": "photo",
+   "hard": true,
+   "expired": false
+  },
+  "2011 Ford F-150 SVT Raptor": {
+   "name": "2011 Ford F-150 SVT Raptor",
+   "make": "Ford",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "480 C",
+   "type": "Pickups & 4x4's",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_FOR_SVT_Raptor_12_01_16x9_WM_8832c1e080.jpg",
+   "gameClass": "C480",
+   "imageKind": "photo",
+   "hard": true,
+   "expired": false
+  },
+  "1973 Land Rover Range Rover": {
+   "name": "1973 Land Rover Range Rover",
+   "make": "Land Rover",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "177 D",
+   "type": "Pickups & 4x4's",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/b884a7bed8d7b7d356f3516ee89f095c.webp",
+   "gameClass": "D177",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "2024 Lexus GX 550 Overtrail": {
+   "name": "2024 Lexus GX 550 Overtrail",
+   "make": "Lexus",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "435 C",
+   "type": "Sports Utility Heroes",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/cb6cbc30b49077b9de3bfae16f898904.webp",
+   "gameClass": "C435",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "1986 Mazda TRMNL Racing RX-7": {
+   "name": "1986 Mazda TRMNL Racing RX-7",
+   "make": "Mazda",
+   "routes": "Autoshow DLC",
+   "pack": "Car Pass",
+   "class": "624 A",
+   "type": "Track Toys",
+   "rarity": "",
+   "gameSource": "Car Pass",
+   "gameDetail": "Car Pass, released 2026-12-03",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Car_Pass_MAZ_RX_7_Drift_86_01_16x9_WM_e37a8eceaf.jpg",
+   "gameClass": "A624",
+   "imageKind": "photo",
+   "hard": false,
+   "expired": false
+  },
+  "1993 Mazda TRMNL Racing RX-7": {
+   "name": "1993 Mazda TRMNL Racing RX-7",
+   "make": "Mazda",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "795 S1",
+   "type": "Drift Cars",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_MAZ_RX_7_Drift_93_01_16x9_WM_e16f5c7536.jpg",
+   "gameClass": "S1795",
+   "imageKind": "photo",
+   "hard": true,
+   "expired": false
+  },
+  "1996 Nissan NISMO 400R": {
+   "name": "1996 Nissan NISMO 400R",
+   "make": "Nissan",
+   "routes": "Autoshow DLC",
+   "pack": "Car Pass",
+   "class": "643 A",
+   "type": "Retro Sports Cars",
+   "rarity": "",
+   "gameSource": "Car Pass",
+   "gameDetail": "Car Pass, released 2026-12-10",
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Car_Pass_NIS_Skyline400_R_96_01_16x9_WM_14307a2059.jpg",
+   "gameClass": "A643",
+   "imageKind": "photo",
+   "hard": false,
+   "expired": false
+  },
+  "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'": {
+   "name": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+   "make": "Porsche",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "605 A",
+   "type": "Rally Monsters",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_POR_65_911_Desert_85_01_16x9_WM_e2a13bb634.jpg",
+   "gameClass": "A605",
+   "imageKind": "photo",
+   "hard": true,
+   "expired": false
+  },
+  "1968 Renault 4L Export": {
+   "name": "1968 Renault 4L Export",
+   "make": "Renault",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "100 D",
+   "type": "Cult Cars",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/2da9a56d0a17d004830fc67e6fa0c8b7.webp",
+   "gameClass": "D100",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "2005 Subaru Forester STi Version": {
+   "name": "2005 Subaru Forester STi Version",
+   "make": "Subaru",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "528 B",
+   "type": "Sports Utility Heroes",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/f9eb0d9b60877e67ffca12c8e5356af2.webp",
+   "gameClass": "B528",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "2024 Subaru Outback Wilderness": {
+   "name": "2024 Subaru Outback Wilderness",
+   "make": "Subaru",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "420 C",
+   "type": "Sports Utility Heroes",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/fe39b518f8e5674fad66d5bcf7f3a928.webp",
+   "gameClass": "C420",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "2007 Toyota Hilux Arctic Trucks AT38": {
+   "name": "2007 Toyota Hilux Arctic Trucks AT38",
+   "make": "Toyota",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "362 D",
+   "type": "Pickups & 4x4's",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://wikiassets.net/forza-567d92/images/4e21e4a4e430a57712f1ceea8d97dfc3.webp",
+   "gameClass": "D362",
+   "imageKind": "thumb",
+   "hard": true,
+   "expired": false
+  },
+  "2025 Toyota 4Runner TRD Pro": {
+   "name": "2025 Toyota 4Runner TRD Pro",
+   "make": "Toyota",
+   "routes": "Seasonal",
+   "pack": "",
+   "class": "474 C",
+   "type": "Pickups & 4x4's",
+   "rarity": "",
+   "gameSource": "Festival Playlist",
+   "gameDetail": null,
+   "image": "https://cdn.forza.net/strapi-uploads/assets/small_FH_6_S08_Reward_Cars_TOY_4_Runner_TRD_Pro_25_02_16x9_WM_3074609820.jpg",
+   "gameClass": "C474",
+   "imageKind": "photo",
+   "hard": true,
+   "expired": false
+  },
+  "2019 Hennessey Ford F-150 VelociRaptor 6X6": {
+   "name": "2019 Hennessey Ford F-150 VelociRaptor 6X6",
+   "make": "Hennessey",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "520 B",
+   "type": "Pickups & 4x4's",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3189.webp",
+   "gameClass": "B520",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2010 BMW M3 GTS": {
+   "name": "2010 BMW M3 GTS",
+   "make": "BMW",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "678 A",
+   "type": "Track Toys",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/1598.webp",
+   "gameClass": "A678",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2008 Koenigsegg CCGT": {
+   "name": "2008 Koenigsegg CCGT",
+   "make": "Koenigsegg",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "900 S2",
+   "type": "Extreme Track Toys",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/1007.webp",
+   "gameClass": "S2900",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2020 Koenigsegg Jesko": {
+   "name": "2020 Koenigsegg Jesko",
+   "make": "Koenigsegg",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "899 S2",
+   "type": "Hypercars",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3315.webp",
+   "gameClass": "S2899",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1962 Ferrari 250 GT Berlinetta Lusso": {
+   "name": "1962 Ferrari 250 GT Berlinetta Lusso",
+   "make": "Ferrari",
+   "routes": "Autoshow, Collection Journal",
+   "pack": "",
+   "class": "475 C",
+   "type": "Rare Classics",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/1578.webp",
+   "gameClass": "C475",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1985 Porsche #185 959 Prodrive Rally Raid": {
+   "name": "1985 Porsche #185 959 Prodrive Rally Raid",
+   "make": "Porsche",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "623 A",
+   "type": "Rally Monsters",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3031.webp",
+   "gameClass": "A623",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2020 Gordon Murray Automotive T.50": {
+   "name": "2020 Gordon Murray Automotive T.50",
+   "make": "Gordon Murray Automotive",
+   "routes": "Autoshow, Collection Journal",
+   "pack": "",
+   "class": "871 S2",
+   "type": "Hypercars",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3599.webp",
+   "gameClass": "S2871",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1973 Porsche 911 Carrera RS": {
+   "name": "1973 Porsche 911 Carrera RS",
+   "make": "Porsche",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "490 C",
+   "type": "Rare Classics",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/260.webp",
+   "gameClass": "C490",
    "imageKind": "thumb",
    "hard": false,
    "expired": false
@@ -8620,7 +8987,7 @@
    "series": 7,
    "season": "Series",
    "points": 60,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -8631,7 +8998,7 @@
    "series": 7,
    "season": "Series",
    "points": 120,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -8838,7 +9205,7 @@
    "series": 7,
    "season": "Spring",
    "points": 15,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -8849,7 +9216,7 @@
    "series": 7,
    "season": "Spring",
    "points": 30,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -8860,7 +9227,7 @@
    "series": 7,
    "season": "Spring",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "BMW - A Class",
    "route": "Road: Highway Circuit, Edamame Circuit, Irokawa Circuit",
@@ -8885,7 +9252,7 @@
    "series": 7,
    "season": "Spring",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Honda & Acura - B Class",
    "route": "Street: Minami Chase, Shuto Charge, Daikoku Chase",
@@ -8910,7 +9277,7 @@
    "series": 7,
    "season": "Spring",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Total Muscle - A Class",
    "route": "Street: Tokyo City Docks Charge, River Descent, Matsumi Climb",
@@ -8927,9 +9294,268 @@
     ]
    },
    "guideLimited": false
+  },
+  {
+   "name": "1993 Mazda TRMNL Racing RX-7",
+   "kind": "Series Reward",
+   "event": "Series Reward 1",
+   "series": 8,
+   "season": "Series",
+   "points": 60,
+   "active": true,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1993 Porsche 911 Turbo S Leichtbau",
+   "kind": "Series Reward",
+   "event": "Series Reward 2",
+   "series": 8,
+   "season": "Series",
+   "points": 120,
+   "active": true,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1971 Datsun #46 V-Sport 1600 WTAC",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 8,
+   "season": "Summer",
+   "points": 15,
+   "active": true,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1984 De Tomaso Pantera GT5",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 8,
+   "season": "Summer",
+   "points": 30,
+   "active": true,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2011 Ford F-150 SVT Raptor",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 8,
+   "season": "Autumn",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2017 Mercedes-AMG GT R",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 8,
+   "season": "Autumn",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2025 Toyota 4Runner TRD Pro",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 8,
+   "season": "Winter",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1982 Lancia 037 Stradale",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 8,
+   "season": "Winter",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 8,
+   "season": "Spring",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1988 Lamborghini Countach LP5000 QV",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 8,
+   "season": "Spring",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2005 Subaru Forester STi Version",
+   "kind": "Series Reward",
+   "event": "Series Reward 1",
+   "series": 9,
+   "season": "Series",
+   "points": 60,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2019 Hennessey Ford F-150 VelociRaptor 6X6",
+   "kind": "Series Reward",
+   "event": "Series Reward 2",
+   "series": 9,
+   "season": "Series",
+   "points": 120,
+   "active": false,
+   "detail": "",
+   "guideLimited": false
+  },
+  {
+   "name": "2024 Subaru Outback Wilderness",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 9,
+   "season": "Summer",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2016 Toyota Land Cruiser Arctic Trucks AT37",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 9,
+   "season": "Summer",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2024 Lexus GX 550 Overtrail",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 9,
+   "season": "Autumn",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2006 Dodge Ram SRT-10",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 9,
+   "season": "Autumn",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1973 Land Rover Range Rover",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 9,
+   "season": "Winter",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "1974 Toyota Celica GT",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 9,
+   "season": "Winter",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2007 Toyota Hilux Arctic Trucks AT38",
+   "kind": "Season Reward",
+   "event": "Season Reward 1",
+   "series": 9,
+   "season": "Spring",
+   "points": 15,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2019 Subaru STI S209",
+   "kind": "Season Reward",
+   "event": "Season Reward 2",
+   "series": 9,
+   "season": "Spring",
+   "points": 30,
+   "active": false,
+   "detail": "",
+   "guideLimited": true
+  },
+  {
+   "name": "2001 Acura Integra Type R",
+   "kind": "Championship",
+   "event": "It's Super Hatchy!",
+   "series": 8,
+   "season": "Summer",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Super Hot Hatch - B Class (B 600)",
+   "route": "Street: Festival Chase, Shimanoyama Charge, River Descent",
+   "guideLimited": false
+  },
+  {
+   "name": "2010 BMW M3 GTS",
+   "kind": "Championship",
+   "event": "Playing Fir Real",
+   "series": 8,
+   "season": "Summer",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Track Toys - S1 Class (S1 800)",
+   "route": "Road: Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit",
+   "guideLimited": false
+  },
+  {
+   "name": "1984 Opel Manta 400",
+   "kind": "Horizon Life - The Trial",
+   "event": "Sleighing It!",
+   "series": 8,
+   "season": "Summer",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Modern Rally - B Class (B 600)",
+   "route": "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble",
+   "guideLimited": false
   }
  ],
- "asOf": "2026-11-28",
+ "asOf": "2026-12-03",
  "rarityAsOf": "2026-11-02",
  "guideWeeks": {
   "1": {
@@ -12171,6 +12797,138 @@
      ""
     ]
    ]
+  },
+  "8": {
+   "Series": [
+    [
+     "Monthly Rivals",
+     "Yukimi Circuit",
+     "1971 Datsun #46 V-Sport 1600 WTAC",
+     ""
+    ]
+   ],
+   "Summer": [
+    [
+     "Weekly Challenge",
+     "Corrado Adventure",
+     "1995 Volkswagen Corrado VR6: own and drive; spend 20,000 CR on upgrades; earn 5 stars at Speed Traps; drive from the Shimanoyama Daytrip Sign Up to the Festival Site within 2 minutes.",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Wreckage Skills",
+     "Earn 3 Wreckage Skills",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Aftermarket Car",
+     "Purchase an Aftermarket Car",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Time Attack",
+     "Complete 1 lap of any Time Attack circuit",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drag Meet",
+     "Complete any Drag Meet",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drift Zone",
+     "Earn at least 1 Star from Drift Zones",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Dirt Race",
+     "Complete a Dirt Race",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Rivals",
+     "Beat a Rival's Ghost",
+     ""
+    ],
+    [
+     "Photo Challenge",
+     "#OpelSights",
+     "Photograph the 1984 Opel Manta 400 at Narai-Juku.",
+     ""
+    ],
+    [
+     "Treasure Hunt",
+     "Shimanoyama Region",
+     "Follow the Photo Clue to Discover the Treasure!",
+     ""
+    ],
+    [
+     "EventLab",
+     "Tokyo Tower Takeover",
+     "Complete GT Deny’s EventLab in an Eclectic Domestic; any class.",
+     ""
+    ],
+    [
+     "Championship",
+     "It's Super Hatchy!",
+     "Super Hot Hatch - B Class (B 600)",
+     "Street: Festival Chase, Shimanoyama Charge, River Descent"
+    ],
+    [
+     "Championship",
+     "Playing Fir Real",
+     "Track Toys - S1 Class (S1 800)",
+     "Road: Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit"
+    ],
+    [
+     "Horizon Life - Time Attack",
+     "Yukimi Time Attack",
+     "Extreme Track Toys - S2 900 - 1:00.000 or faster",
+     ""
+    ],
+    [
+     "Horizon Life - Drift Attack",
+     "Yukimi Drift Attack",
+     "Drift Cars - S1 800 - score at least 120,000 points",
+     ""
+    ],
+    [
+     "PR Stunt - Danger Sign",
+     "Stadium Jump",
+     "Unlimited Offroad - A 700 - jump 260.0 m",
+     ""
+    ],
+    [
+     "PR Stunt - Speed Trap",
+     "Lake View",
+     "Unlimited Offroad - A 700 - reach 85.0 mph (136.8 km/h)",
+     ""
+    ],
+    [
+     "PR Stunt - Speed Zone",
+     "Farmland Curve",
+     "Unlimited Offroad - A 700 - average 80.0 mph (128.7 km/h)",
+     ""
+    ],
+    [
+     "Horizon Life - The Trial",
+     "Sleighing It!",
+     "Modern Rally - B Class (B 600)",
+     "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble"
+    ],
+    [
+     "Horizon Stunt Party",
+     "Mini Games",
+     "Complete any Horizon Stunt Party",
+     ""
+    ]
+   ]
   }
  },
  "guidePlans": {
@@ -12320,6 +13078,144 @@
      ]
     ]
    }
+  },
+  "8": {
+   "Summer": {
+    "note": "The Volkswagen is required for the weekly chapters. Select an event below to check its own vehicle restriction and points.",
+    "steps": [
+     [
+      5,
+      "Corrado Adventure",
+      "Drive the 1995 Volkswagen Corrado VR6 and complete all four chapters in order. Upgrade it for 20,000 CR, collect five Speed Trap stars, then drive from the Shimanoyama Daytrip Sign Up to the Festival Site within two minutes.",
+      null,
+      "Corrado Adventure"
+     ],
+     [
+      5,
+      "It's Super Hatchy!",
+      "Use a B 600 Super Hot Hatch, such as the 2017 Ford Focus RS. Finish the three street races with the highest championship points.",
+      null,
+      "It's Super Hatchy!"
+     ],
+     [
+      5,
+      "Playing Fir Real",
+      "Use an S1 800 Track Toy, such as the 2008 Dodge Viper SRT-10 ACR. Finish first on points across the three road races.",
+      null,
+      "Playing Fir Real"
+     ],
+     [
+      5,
+      "Tokyo Tower Takeover",
+      "Open the weekly EventLab tile and complete it in an Eclectic Domestic. The 1991 Honda Beat qualifies in any class.",
+      null,
+      "Tokyo Tower Takeover"
+     ],
+     [
+      2,
+      "#OpelSights",
+      "Photograph the 1984 Opel Manta 400 at Narai-Juku. The same car is this week’s Trial reward.",
+      null,
+      "#OpelSights"
+     ],
+     [
+      3,
+      "Shimanoyama Region",
+      "Open the Shimanoyama photo clue and smash the chest in that region. Any car can collect it.",
+      null,
+      "Shimanoyama Region"
+     ],
+     [
+      2,
+      "Stadium Jump",
+      "Use an A 700 Unlimited Offroad vehicle, such as the 2016 Jeep Trailcat. Jump at least 260.0 m.",
+      null,
+      "Stadium Jump"
+     ],
+     [
+      3,
+      "Yukimi Time Attack",
+      "Use an S2 900 Extreme Track Toy, such as the 2020 Lamborghini Essenza SCV12, and set a time of 1:00.000 or faster.",
+      null,
+      "Yukimi Time Attack"
+     ],
+     [
+      10,
+      "Sleighing It!",
+      "Enter the online Trial with the Legend wristband and a B 600 Modern Rally car, such as the 2011 Subaru WRX STI. Win two team races against the unbeatable Drivatars.",
+      null,
+      "Sleighing It!"
+     ]
+    ],
+    "plans": [
+     [
+      15,
+      "单人 15 分",
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     [
+      30,
+      "单人 30 分",
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ],
+     [
+      30,
+      "联机 30 分",
+      [
+       0,
+       1,
+       2,
+       8,
+       4,
+       5
+      ]
+     ]
+    ],
+    "seriesNote": "Summer offers 58 points including its Monthly Rivals point. The monthly clean lap awards one point to each of the four seasons, so the series total can reach 61 in week one. The 120-point car requires further weeks.",
+    "links": [
+     [
+      {
+       "zh": "官方赛季公告",
+       "en": "Official series announcement"
+      },
+      "https://forza.net/news/forza-horizon-6-series-8"
+     ],
+     [
+      {
+       "zh": "每周实机积分与规则",
+       "en": "In-game point requirements"
+      },
+      "https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/"
+     ],
+     [
+      {
+       "zh": "当周赛道与任务攻略",
+       "en": "Weekly events and circuits"
+      },
+      "https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/"
+     ],
+     [
+      {
+       "zh": "实机任务卡",
+       "en": "In-game event cards"
+      },
+      "https://forza.labsgg.com/series/details"
+     ]
+    ]
+   }
   }
  },
  "guidePermanent": [
@@ -12407,6 +13303,79 @@
       "en": "S7 Monthly Rivals in-game screenshots"
      },
      "https://www.vgover.com/news/245522"
+    ]
+   ]
+  },
+  "8": {
+   "Summer": [
+    [
+     {
+      "zh": "官方赛季公告",
+      "en": "Official series announcement"
+     },
+     "https://forza.net/news/forza-horizon-6-series-8"
+    ],
+    [
+     {
+      "zh": "每周实机积分与规则",
+      "en": "In-game point requirements"
+     },
+     "https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/"
+    ],
+    [
+     {
+      "zh": "当周赛道与任务攻略",
+      "en": "Weekly events and circuits"
+     },
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/"
+    ],
+    [
+     {
+      "zh": "实机任务卡",
+      "en": "In-game event cards"
+     },
+     "https://forza.labsgg.com/series/details"
+    ]
+   ],
+   "Series": [
+    [
+     {
+      "zh": "实机月度劲敌与积分",
+      "en": "Monthly Rivals and points"
+     },
+     "https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/"
+    ],
+    [
+     {
+      "zh": "赛季积分车与日程",
+      "en": "Series reward schedule"
+     },
+     "https://forza.net/news/forza-horizon-6-series-8"
+    ],
+    [
+     {
+      "zh": "返场积分奖励实录",
+      "en": "Returning rewards and point thresholds"
+     },
+     "https://www.reddit.com/r/ForzaHorizon/comments/1y9ey2j/comment/19tfettqdtzwk/"
+    ]
+   ]
+  },
+  "9": {
+   "Series": [
+    [
+     {
+      "zh": "官方后续系列赛预告",
+      "en": "Official upcoming series preview"
+     },
+     "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+    ],
+    [
+     {
+      "zh": "玩家游戏列表预览",
+      "en": "Player playlist preview"
+     },
+     "https://www.reddit.com/r/ForzaHorizon/comments/1y9ey2j/comment/19tfettqdtzwk/"
     ]
    ]
   }
@@ -13806,7 +14775,7 @@
    "Seasonal"
   ],
   "1988 Mitsubishi Starion ESI-R": [
-   "Seasonal"
+   "Seasonal, Aftermarket"
   ],
   "1990 Mitsubishi #269 Attacking the Clock Racing Minicab Time Attack": [
    "Autoshow DLC",
@@ -14401,7 +15370,7 @@
    "Autoshow, Wheelspin"
   ],
   "2006 Vauxhall Astra VXR": [
-   "Seasonal"
+   "Seasonal, Aftermarket"
   ],
   "1963 Volkswagen Beetle": [
    "Autoshow, Wheelspin"
@@ -14463,6 +15432,50 @@
   ],
   "2019 Zenvo TSR-S": [
    "Autoshow, Wheelspin"
+  ],
+  "1964 Datsun Baby": [
+   "Treasure"
+  ],
+  "1971 Datsun #46 V-Sport 1600 WTAC": [
+   "Seasonal"
+  ],
+  "2011 Ford F-150 SVT Raptor": [
+   "Seasonal"
+  ],
+  "1973 Land Rover Range Rover": [
+   "Seasonal"
+  ],
+  "2024 Lexus GX 550 Overtrail": [
+   "Seasonal"
+  ],
+  "1986 Mazda TRMNL Racing RX-7": [
+   "Autoshow DLC",
+   "Car Pass"
+  ],
+  "1993 Mazda TRMNL Racing RX-7": [
+   "Seasonal"
+  ],
+  "1996 Nissan NISMO 400R": [
+   "Autoshow DLC",
+   "Car Pass"
+  ],
+  "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'": [
+   "Seasonal"
+  ],
+  "1968 Renault 4L Export": [
+   "Seasonal"
+  ],
+  "2005 Subaru Forester STi Version": [
+   "Seasonal"
+  ],
+  "2024 Subaru Outback Wilderness": [
+   "Seasonal"
+  ],
+  "2007 Toyota Hilux Arctic Trucks AT38": [
+   "Seasonal"
+  ],
+  "2025 Toyota 4Runner TRD Pro": [
+   "Seasonal"
   ]
  },
  "taskTextZh": {
@@ -14882,7 +15895,19 @@
    "锦标赛 Streets Ahead": "季节锦标赛 · 街头领跑",
    "锦标赛 You're doing G-R8": "季节锦标赛 · G，太厉害了8！",
    "涩谷十字路口测速": "测速照相 · 涩谷十字路口",
-   "终极考验 Torque of the Town": "终极考验 · 城市扭矩"
+   "终极考验 Torque of the Town": "终极考验 · 城市扭矩",
+   "Corrado Adventure": "Corrado 冒险",
+   "#OpelSights": "#欧宝视界",
+   "Tokyo Tower Takeover": "东京塔接管",
+   "It's Super Hatchy!": "超级吸睛！",
+   "Playing Fir Real": "真杉飙速",
+   "Yukimi Time Attack": "雪见计时赛",
+   "Yukimi Drift Attack": "雪见漂移冲分赛",
+   "Stadium Jump": "体育场飞越",
+   "Lake View": "湖景",
+   "Farmland Curve": "农田弯路",
+   "Sleighing It!": "雪橇飞驰！",
+   "Yukimi Circuit": "雪见环道赛"
   },
   "requirements": {
    "Bank a 10,000 point Skill Chain": "结算 10000 连续技术分",
@@ -15284,7 +16309,19 @@
    "Honda & Acura - B Class": "本田 & 讴歌 · B 级",
    "1994 Subaru Vivio RX-R - B Class - 58.000 seconds": "1994 斯巴鲁 Vivio RX-R · B 级 · 58.000 秒",
    "1994 Subaru Vivio RX-R - B Class - 130.0 mph": "1994 斯巴鲁 Vivio RX-R · B 级 · 130.0 英里/时",
-   "1994 Subaru Vivio RX-R - B Class - 135.0 mph": "1994 斯巴鲁 Vivio RX-R · B 级 · 135.0 英里/时"
+   "1994 Subaru Vivio RX-R - B Class - 135.0 mph": "1994 斯巴鲁 Vivio RX-R · B 级 · 135.0 英里/时",
+   "1995 Volkswagen Corrado VR6: own and drive; spend 20,000 CR on upgrades; earn 5 stars at Speed Traps; drive from the Shimanoyama Daytrip Sign Up to the Festival Site within 2 minutes.": "拥有并驾驶 1995 大众 Corrado VR6，依次花费 20,000 CR 升级、在测速照相累计获得 5 星，然后在 2 分钟内从霜山一日游报名处开到嘉年华会场。",
+   "Photograph the 1984 Opel Manta 400 at Narai-Juku.": "在奈良井宿拍摄一张 1984 欧宝 Manta 400 的照片。",
+   "Complete GT Deny’s EventLab in an Eclectic Domestic; any class.": "驾驶任意等级的个性本土车型，完成 GT Deny 制作的赛事。",
+   "Super Hot Hatch - B Class (B 600)": "超高性能掀背车，B 级，最高 B 600。",
+   "Track Toys - S1 Class (S1 800)": "赛道玩具，S1 级，最高 S1 800。",
+   "Extreme Track Toys - S2 900 - 1:00.000 or faster": "驾驶极限赛道玩具（S2 级，最高 S2 900），在 1:00.000 以内完赛。",
+   "Drift Cars - S1 800 - score at least 120,000 points": "驾驶漂移车（S1 级，最高 S1 800），取得至少 120,000 漂移分。",
+   "Unlimited Offroad - A 700 - jump 260.0 m": "驾驶无限制越野车（A 级，最高 A 700），飞跃至少 260.0 米。",
+   "Unlimited Offroad - A 700 - reach 85.0 mph (136.8 km/h)": "驾驶无限制越野车（A 级，最高 A 700），通过时达到 85.0 英里/时（136.8 公里/时）。",
+   "Unlimited Offroad - A 700 - average 80.0 mph (128.7 km/h)": "驾驶无限制越野车（A 级，最高 A 700），区间均速达到 80.0 英里/时（128.7 公里/时）。",
+   "Modern Rally - B Class (B 600)": "现代拉力赛车，B 级，最高 B 600。",
+   "1971 Datsun #46 V-Sport 1600 WTAC": "1971 达特桑 #46 V-Sport 1600 WTAC"
   },
   "courses": {
    "Airfield Trail": "机场越野小径",
@@ -15460,7 +16497,10 @@
    "Road: Highway Circuit, Edamame Circuit, Irokawa Circuit": "公路竞速赛：高速公路环道赛、毛豆环道赛、色川环道赛",
    "Road: Coastline Sprint, Ito Sprint, Satta Sprint": "公路竞速赛：海岸线冲刺赛、伊东冲刺赛、萨埵冲刺赛",
    "Street: Minami Chase, Shuto Charge, Daikoku Chase": "街头竞速赛：南区追逐赛、首都冲锋赛、大黑追逐赛",
-   "Street: Tokyo City Docks Charge, River Descent, Matsumi Climb": "街头竞速赛：东京码头冲锋赛、河流下坡赛、六见爬坡赛"
+   "Street: Tokyo City Docks Charge, River Descent, Matsumi Climb": "街头竞速赛：东京码头冲锋赛、河流下坡赛、六见爬坡赛",
+   "Street: Festival Chase, Shimanoyama Charge, River Descent": "街头竞速赛：嘉年华追逐赛、霜山冲锋赛、河流下坡赛",
+   "Road: Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit": "公路竞速赛：雪见环道赛、霜山冲刺赛、奈良井宿环道赛",
+   "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble": "泥地竞速赛：鲷鱼烧攀爬赛、樱花园径道赛、地平线体育场攀爬赛"
   },
   "kinds": {
    "Monthly Rivals": "每月劲敌",
@@ -15496,7 +16536,8 @@
    "Series Reward": "系列赛奖励",
    "Season Reward": "季节奖励",
    "Playlist History": "游戏列表历史",
-   "Community Gift": "社区赠礼"
+   "Community Gift": "社区赠礼",
+   "EventLab": "EVENTLAB"
   },
   "terms": {
    "Coastline Sprint": "海岸线冲刺赛",
@@ -15932,7 +16973,8 @@
    "2025 McLaren W1": "2025 迈凯伦 W1",
    "2025 BMW M4 CS": "2025 宝马 M4 CS",
    "2014 Lamborghini Huracán LP 610-4": "2014 兰博基尼 Huracán LP 610-4",
-   "2008 Mazda Furai": "2008 马自达 Furai"
+   "2008 Mazda Furai": "2008 马自达 Furai",
+   "Set a clean Rivals time at Yukimi Circuit": "在雪见环道赛刷新劲敌赛干净利落纪录"
   },
   "instructions": {
    "驾驶 2013 Wuling Sunshine S → 安装车身套件 → 赢 Edo Circuit → 在 Soko 78 玩家房屋拍该车。": "拥有并驾驶 2013 五菱 Sunshine S → 为 2013 五菱 Sunshine S 购买并安装车身套件 → 驾驶 2013 五菱 Sunshine S 赢得江户环道赛 → 驾驶 2013 五菱 Sunshine S 在玩家房屋“78 号仓库”拍摄一张照片。",
@@ -15945,7 +16987,18 @@
    "用同一辆 B 级 Vivio RX-R，通过测速照相点达到 209.2 公里/小时。": "用同一辆 B 级 1994 斯巴鲁 Vivio RX-R，通过测速照相点达到 130.0 英里/时（约 209.2 千米/时）。",
    "用 A 级 Total Muscle 车辆参加。需要金腕带及在线多人，队伍三轮先赢两轮。": "使用 A 级全品类肌肉车参赛。需要金腕带及在线多人，队伍三轮先赢两轮。",
    "当周实机的每周挑战使用 2013 Wuling Sunshine S。游戏内任务卡会显示具体章节和进度。": "当周实机的每周挑战使用 2013 五菱 Sunshine S。游戏内任务卡会显示具体章节和进度。",
-   "先看本赛季已有积分。两项月度劲敌各做一个有效圈，每项为每周各记 1 分、全赛季 4 分；两项全赛季合计 8 分，其中春季的 2 分已算进春季满分 54。从赛季零分起，理论上春季全做完再计入前 3 周的月度劲敌分刚好 60；120 分要有前几周的进度。": "先看本赛季已有积分。两项月度劲敌各做一个有效圈，每项为每周各记 1 分、全赛季 4 分；两项全赛季合计 8 分，其中春季的 2 分已算进春季满分 54。从赛季零分起，理论上春季全做完再计入前 3 周的月度劲敌分刚好 60；120 分要有前几周的进度。"
+   "先看本赛季已有积分。两项月度劲敌各做一个有效圈，每项为每周各记 1 分、全赛季 4 分；两项全赛季合计 8 分，其中春季的 2 分已算进春季满分 54。从赛季零分起，理论上春季全做完再计入前 3 周的月度劲敌分刚好 60；120 分要有前几周的进度。": "先看本赛季已有积分。两项月度劲敌各做一个有效圈，每项为每周各记 1 分、全赛季 4 分；两项全赛季合计 8 分，其中春季的 2 分已算进春季满分 54。从赛季零分起，理论上春季全做完再计入前 3 周的月度劲敌分刚好 60；120 分要有前几周的进度。",
+   "Drive the 1995 Volkswagen Corrado VR6 and complete all four chapters in order. Upgrade it for 20,000 CR, collect five Speed Trap stars, then drive from the Shimanoyama Daytrip Sign Up to the Festival Site within two minutes.": "驾驶 1995 大众 Corrado VR6，依次完成四章：花费 20,000 CR 升级；在测速照相累计获得 5 星；在 2 分钟内从霜山一日游报名处开到嘉年华会场。",
+   "Use a B 600 Super Hot Hatch, such as the 2017 Ford Focus RS. Finish the three street races with the highest championship points.": "驾驶 B 级超高性能掀背车（最高 B 600），例如 2017 福特 Focus RS。参加全部三场街头赛，以锦标赛总积分第一完赛。",
+   "Use an S1 800 Track Toy, such as the 2008 Dodge Viper SRT-10 ACR. Finish first on points across the three road races.": "驾驶 S1 级赛道玩具（最高 S1 800），例如 2008 道奇 Viper SRT-10 ACR。跑完三场公路赛，以总积分第一完赛。",
+   "Open the weekly EventLab tile and complete it in an Eclectic Domestic. The 1991 Honda Beat qualifies in any class.": "从本周赛事蓝图任务卡进入，驾驶个性本土车型完成赛事即可。1991 本田 Beat 可以参加，车辆等级不限。",
+   "Photograph the 1984 Opel Manta 400 at Narai-Juku. The same car is this week’s Trial reward.": "在奈良井宿拍摄一张 1984 欧宝 Manta 400 的照片。本周终极考验也奖励这辆车。",
+   "Open the Shimanoyama photo clue and smash the chest in that region. Any car can collect it.": "查看霜山区的照片提示，驾驶任意车辆找到并撞开该地区的藏宝箱。",
+   "Use an A 700 Unlimited Offroad vehicle, such as the 2016 Jeep Trailcat. Jump at least 260.0 m.": "驾驶 A 级无限制越野车（最高 A 700），例如 2016 Jeep Trailcat。在体育场的危险标志飞跃至少 260.0 米。",
+   "Use an S2 900 Extreme Track Toy, such as the 2020 Lamborghini Essenza SCV12, and set a time of 1:00.000 or faster.": "驾驶 S2 级极限赛道玩具（最高 S2 900），例如 2020 兰博基尼 Essenza SCV12，在 1:00.000 以内跑完一圈。",
+   "Enter the online Trial with the Legend wristband and a B 600 Modern Rally car, such as the 2011 Subaru WRX STI. Win two team races against the unbeatable Drivatars.": "取得传奇腕带后，驾驶 B 级现代拉力赛车（最高 B 600），例如 2011 斯巴鲁 WRX STI，进入在线终极考验。与队友合力战胜最高难度的 AI，三局两胜。",
+   "The Volkswagen is required for the weekly chapters. Select an event below to check its own vehicle restriction and points.": "只有每周四章指定驾驶这辆大众。其他项目请按各自的车辆限制选车。",
+   "Summer offers 58 points including its Monthly Rivals point. The monthly clean lap awards one point to each of the four seasons, so the series total can reach 61 in week one. The 120-point car requires further weeks.": "夏季共有 58 分，其中已含本周的 1 分每月劲敌。完成每月劲敌的干净圈会给四季各记 1 分，因此第一周赛季总积分最高可达 61 分，可以领取 60 分车辆；120 分奖励需要继续参加后续季节。"
   },
   "source": {
    "locale": "zh-CN",
@@ -15955,6 +17008,16 @@
     "requirements": 156,
     "courses": 88,
     "kinds": 21
+   },
+   "series8": {
+    "gameBuild": "6.498.592.0",
+    "method": "Matching EN/CHS game string IDs for event names, circuits and race classes. Composite instructions use the verified event cards and original numeric targets.",
+    "links": [
+     "https://forza.net/news/forza-horizon-6-series-8",
+     "https://forza.labsgg.com/series/details",
+     "https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/",
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/"
+    ]
    }
   }
  },
@@ -16050,6 +17113,42 @@
         "en": "Acquisition requirements"
        },
        "https://damnmodz.com/wiki/forza-horizon-6/cars/"
+      ]
+     ]
+    },
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
       ]
      ]
     }
@@ -16907,6 +18006,42 @@
         "en": "Acquisition requirements"
        },
        "https://traxion.gg/how-to-complete-the-bamboo-bash-collectables-challenge-in-forza-horizon-6/"
+      ]
+     ]
+    },
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
       ]
      ]
     }
@@ -18290,6 +19425,42 @@
        "https://damnmodz.com/wiki/forza-horizon-6/cars/"
       ]
      ]
+    },
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
     }
    ]
   },
@@ -18321,6 +19492,42 @@
         "en": "Acquisition requirements"
        },
        "https://zilliongamer.com/racing/c/lists/free-legendary-cars-forza-horizon-6"
+      ]
+     ]
+    },
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
       ]
      ]
     }
@@ -18387,6 +19594,42 @@
         "en": "Acquisition requirements"
        },
        "https://www.gameshedge.com/forza-horizon-6-secret-cars-guide/"
+      ]
+     ]
+    },
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
       ]
      ]
     }
@@ -18750,6 +19993,846 @@
         "en": "Acquisition requirements"
        },
        "https://damnmodz.com/wiki/forza-horizon-6/cars/"
+      ]
+     ]
+    }
+   ]
+  },
+  "2007 Alfa Romeo 8C Competizione": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2020 BMW M8 Competition Coupé": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2021 Mercedes-AMG SL 63": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2008 Koenigsegg CCGT": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2020 Mercedes-AMG GT Black Series": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2013 Ferrari 458 Speciale": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1987 Mercedes-Benz AMG Hammer Coupe": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1988 Mitsubishi Starion ESI-R": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2006 Vauxhall Astra VXR": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "雪见体育场改装车辆",
+      "en": "Yukimi Stadium Aftermarket Cars"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "S8 夏季开始后，该车可在轮换车位出现。",
+      "en": "This car is in the rotating stock from the start of Series 8."
+     },
+     "steps": [
+      {
+       "zh": "开到体育场内的车友会，查看当次刷新的改装车辆。在场时按购买提示操作，车辆与价格随库存轮换。",
+       "en": "Visit the Car Meet inside the stadium and inspect the current Aftermarket Car. Use its purchase prompt if this model is on sale. Stock and prices rotate."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2004 Maserati MC12": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2025 GR GT (Prototype)": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2020 Koenigsegg Jesko": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1985 Porsche #185 959 Prodrive Rally Raid": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2022 Hyundai N Vision 74": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1973 Porsche 911 Carrera RS": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "2019 Ginetta G40 Junior": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1967 Renault 8 Gordini": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "S9 改装车辆预告",
+      "en": "Upcoming Series 9 Aftermarket stock"
+     },
+     "path": {
+      "zh": "自由漫游 → 雪见体育场 → 车友会",
+      "en": "Freeroam → Yukimi Stadium → Car Meet"
+     },
+     "milestone": {
+      "zh": "2026 年 12 月 31 日至 2027 年 1 月 28 日。",
+      "en": "December 31, 2026 to January 28, 2027."
+     },
+     "steps": [
+      {
+       "zh": "S9 开始后，前往车友会检查当次刷新的库存。该车仅为轮换候选。",
+       "en": "Once Series 9 begins, inspect the rotating stock at the Car Meet. This model is one of the possible spawns."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1986 Mazda TRMNL Racing RX-7": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "车辆通行证",
+      "en": "Car Pass"
+     },
+     "path": {
+      "zh": "车展 → 车辆通行证",
+      "en": "Autoshow → Car Pass"
+     },
+     "milestone": {
+      "zh": "12 月 3 日起可领取。",
+      "en": "Available from December 3, 2026."
+     },
+     "steps": [
+      {
+       "zh": "持有车辆通行证或含该通行证的版本，自开放日起在车展领取该车型。",
+       "en": "With the Car Pass or an edition that includes it, claim this model in the Autoshow from its release date."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1996 Nissan NISMO 400R": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "车辆通行证",
+      "en": "Car Pass"
+     },
+     "path": {
+      "zh": "车展 → 车辆通行证",
+      "en": "Autoshow → Car Pass"
+     },
+     "milestone": {
+      "zh": "12 月 10 日起可领取。",
+      "en": "Available from December 10, 2026."
+     },
+     "steps": [
+      {
+       "zh": "持有车辆通行证或含该通行证的版本，自开放日起在车展领取该车型。",
+       "en": "With the Car Pass or an edition that includes it, claim this model in the Autoshow from its release date."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1968 Renault 4L Export": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "游戏列表历史 · S9 预告",
+      "en": "Playlist History · Series 9 preview"
+     },
+     "path": {
+      "zh": "嘉年华游戏列表 → 系列赛历史 → 累计积分奖励",
+      "en": "Festival Playlist → Series History → Lifetime Points rewards"
+     },
+     "milestone": {
+      "zh": "12 月 31 日随 S9 加入；官方尚未公布所需累计积分。",
+      "en": "Joins on December 31; the required lifetime points have not been announced."
+     },
+     "steps": [
+      {
+       "zh": "各系列赛中获得的嘉年华游戏列表积分都计入累计进度。S9 开放后，请在系列赛历史查看该车的实际积分门槛并领取。",
+       "en": "Festival Playlist points accumulate across series. After Series 9 begins, check the reward tile in Series History for the threshold and claim the car there."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
+      ]
+     ]
+    }
+   ]
+  },
+  "1964 Datsun Baby": {
+   "methods": [
+    {
+     "heading": {
+      "zh": "传奇岛秘藏座驾 · S9 预告",
+      "en": "Legend Island Treasure Car · Series 9 preview"
+     },
+     "path": {
+      "zh": "探索日本 → 秘藏座驾 → 传奇岛",
+      "en": "Discover Japan → Treasure Cars → Legend Island"
+     },
+     "milestone": {
+      "zh": "12 月 31 日起永久开放。",
+      "en": "Available permanently from December 31, 2026."
+     },
+     "steps": [
+      {
+       "zh": "在 S9 开放后进入传奇岛，在秘藏座驾栏阅读线索，到岛上搜索并领取这辆车。具体车位尚未核实。",
+       "en": "After Series 9 starts, visit Legend Island and inspect the Treasure Cars clue to find and claim the vehicle. Its precise position has yet to be verified."
+      }
+     ],
+     "sources": [
+      [
+       {
+        "zh": "官方更新说明",
+        "en": "Official release notes"
+       },
+       "https://support.forza.net/hc/en-us/articles/58083061190419-FH6-Release-Notes-November-30-2026"
+      ],
+      [
+       {
+        "zh": "赛季公告",
+        "en": "Series announcement"
+       },
+       "https://forza.net/news/forza-horizon-6-series-8"
       ]
      ]
     }
@@ -23484,6 +25567,145 @@
        "url": "https://www.reddit.com/r/forza/comments/1y651qt/fh6_spring_information_thread_series_7/"
       }
      ]
+    }
+   }
+  },
+  "8": {
+   "Summer": {
+    "Corrado Adventure": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Wreckage Skills": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-03"
+    },
+    "Aftermarket Car": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-04"
+    },
+    "Time Attack": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-05"
+    },
+    "Drag Meet": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-06"
+    },
+    "Drift Zone": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-07"
+    },
+    "Dirt Race": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-08"
+    },
+    "Rivals": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-09"
+    },
+    "#OpelSights": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Shimanoyama Region": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Tokyo Tower Takeover": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "It's Super Hatchy!": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Playing Fir Real": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Yukimi Time Attack": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Yukimi Drift Attack": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Stadium Jump": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Lake View": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Farmland Curve": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Sleighing It!": {
+     "note": {
+      "zh": "完成可得 10 分。",
+      "en": "Complete this event for 10 points."
+     }
+    },
+    "Mini Games": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    }
+   },
+   "Series": {
+    "Yukimi Circuit": {
+     "note": {
+      "zh": "用指定的 Datsun 在雪见环道赛完成一圈有效成绩：禁止碰撞和倒转。四季各记 1 分，赛季共 4 分。",
+      "en": "Set a clean lap in the provided Datsun without collisions or rewinds. One point is credited to each season, four for the series."
+     }
     }
    }
   }

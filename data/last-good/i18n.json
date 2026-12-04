@@ -9197,11 +9197,137 @@
    "modelZh": "TSR-S",
    "shortEn": "Zenvo TSR-S",
    "shortZh": "Zenvo TSR-S"
+  },
+  "1964 Datsun Baby": {
+   "id": 4189,
+   "makeEn": "Datsun",
+   "makeZh": "达特桑",
+   "modelEn": "Baby",
+   "modelZh": "Baby",
+   "shortEn": "Datsun Baby",
+   "shortZh": "达特桑 Baby"
+  },
+  "1971 Datsun #46 V-Sport 1600 WTAC": {
+   "id": 4274,
+   "makeEn": "Datsun",
+   "makeZh": "达特桑",
+   "modelEn": "#46 V-Sport 1600 WTAC",
+   "modelZh": "#46 V-Sport 1600 WTAC",
+   "shortEn": "#46 Datsun 1600",
+   "shortZh": "#46 达特桑 1600"
+  },
+  "2011 Ford F-150 SVT Raptor": {
+   "id": 1460,
+   "makeEn": "Ford",
+   "makeZh": "福特",
+   "modelEn": "F-150 SVT Raptor",
+   "modelZh": "F-150 SVT Raptor",
+   "shortEn": "Ford Raptor '11",
+   "shortZh": "福特 Raptor '11"
+  },
+  "1973 Land Rover Range Rover": {
+   "id": 2985,
+   "makeEn": "Land Rover",
+   "makeZh": "路虎",
+   "modelEn": "Range Rover",
+   "modelZh": "Range Rover",
+   "shortEn": "Range Rover '73",
+   "shortZh": "Range Rover '73"
+  },
+  "2024 Lexus GX 550 Overtrail": {
+   "id": 4071,
+   "makeEn": "Lexus",
+   "makeZh": "雷克萨斯",
+   "modelEn": "GX 550 Overtrail",
+   "modelZh": "GX 550 Overtrail",
+   "shortEn": "Lexus GX 550",
+   "shortZh": "雷克萨斯 GX 550"
+  },
+  "1986 Mazda TRMNL Racing RX-7": {
+   "id": 4301,
+   "makeEn": "Mazda",
+   "makeZh": "马自达",
+   "modelEn": "TRMNL Racing RX-7",
+   "modelZh": "TRMNL Racing RX-7",
+   "shortEn": "RX-7 Drift '86",
+   "shortZh": "RX-7 Drift '86"
+  },
+  "1993 Mazda TRMNL Racing RX-7": {
+   "id": 4302,
+   "makeEn": "Mazda",
+   "makeZh": "马自达",
+   "modelEn": "TRMNL Racing RX-7",
+   "modelZh": "TRMNL Racing RX-7",
+   "shortEn": "RX-7 Drift '93",
+   "shortZh": "RX-7 Drift '93"
+  },
+  "1996 Nissan NISMO 400R": {
+   "id": 4120,
+   "makeEn": "Nissan",
+   "makeZh": "日产",
+   "modelEn": "NISMO 400R",
+   "modelZh": "NISMO 400R",
+   "shortEn": "NISMO 400R",
+   "shortZh": "NISMO 400R"
+  },
+  "1989 Porsche #65 Rothsport Racing 911 'Desert Flyer'": {
+   "id": 3188,
+   "makeEn": "Porsche",
+   "makeZh": "保时捷",
+   "modelEn": "#65 Rothsport Racing 911 'Desert Flyer'",
+   "modelZh": "#65 Rothsport Racing 911 'Desert Flyer'",
+   "shortEn": "#65 911 Desert",
+   "shortZh": "#65 911 Desert"
+  },
+  "1968 Renault 4L Export": {
+   "id": 3261,
+   "makeEn": "Renault",
+   "makeZh": "雷诺",
+   "modelEn": "4L Export",
+   "modelZh": "4L Export",
+   "shortEn": "Renault 4L '68",
+   "shortZh": "雷诺 4L '68"
+  },
+  "2005 Subaru Forester STi Version": {
+   "id": 4327,
+   "makeEn": "Subaru",
+   "makeZh": "斯巴鲁",
+   "modelEn": "Forester STi Version",
+   "modelZh": "Forester STi Version",
+   "shortEn": "Forester STi '05",
+   "shortZh": "Forester STi '05"
+  },
+  "2024 Subaru Outback Wilderness": {
+   "id": 3898,
+   "makeEn": "Subaru",
+   "makeZh": "斯巴鲁",
+   "modelEn": "Outback Wilderness",
+   "modelZh": "Outback Wilderness",
+   "shortEn": "Outback '24",
+   "shortZh": "Outback '24"
+  },
+  "2007 Toyota Hilux Arctic Trucks AT38": {
+   "id": 2656,
+   "makeEn": "Toyota",
+   "makeZh": "丰田",
+   "modelEn": "Hilux Arctic Trucks AT38",
+   "modelZh": "Hilux Arctic Trucks AT38",
+   "shortEn": "Toyota AT38",
+   "shortZh": "丰田 AT38"
+  },
+  "2025 Toyota 4Runner TRD Pro": {
+   "id": 4309,
+   "makeEn": "Toyota",
+   "makeZh": "丰田",
+   "modelEn": "4Runner TRD Pro",
+   "modelZh": "4Runner TRD Pro",
+   "shortEn": "4Runner TRD '25",
+   "shortZh": "4Runner TRD '25"
   }
  },
  "source": {
   "game": "Forza Horizon 6",
-  "build": "6.483.970.0",
+  "build": "6.498.592.0",
   "sourceFiles": [
    "media/Stripped/StringTables/CHS.zip",
    "media/Stripped/StringTables/EN.zip"
