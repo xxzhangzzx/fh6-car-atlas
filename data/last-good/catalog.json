@@ -1,30 +1,30 @@
 {
  "weeklyTreasureChest": {
-  "id": "chest-s8-summer",
+  "id": "chest-s8-autumn",
   "layer": "Treasure Chests",
-  "x": 136,
-  "y": 1587,
+  "x": 1371,
+  "y": 626,
   "radius": 7,
   "series": 8,
-  "season": "Summer",
+  "season": "Autumn",
   "name": [
-   "霜山区藏宝箱 · S8 夏季",
-   "Shimanoyama treasure chest · S8 Summer"
+   "高城区藏宝箱 · S8 秋季",
+   "Takashiro treasure chest · S8 Autumn"
   ],
   "note": [
-   "在地图西侧找到雪见体育场，进入主场西侧的小型田径场，沿红色跑道找到并撞碎宝箱。",
-   "At Yukimi Stadium on the west side of the map, enter the smaller athletics track west of the main stadium and smash the chest on the red running lanes."
+   "从曾尔环道赛向西出发，第一个路口右转。沿碎石路绕到农田北侧，顺土路上坡，登顶后左转，沿山脊开到梯田上方的宝箱处。",
+   "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge."
   ],
   "sources": [
-   "https://www.gameshedge.com/forza-horizon-6-shimanoyama-region-treasure-hunt-guide-horizon-holidays-update/",
-   "https://www.reddit.com/r/ForzaHorizon/comments/1ybu495/comment/19tkfj7vmk4jm/"
+   "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
+   "https://www.youtube.com/watch?v=qdYlJooI0SE"
   ],
   "photo": {
-   "url": "https://www.gameshedge.com/wp-content/uploads/2026/12/Forza-Horizon-6-Shimanoyama-Region-Treasure-Hunt-Guide-Horizon-Holidays-1.jpg",
-   "source": "https://www.gameshedge.com/forza-horizon-6-shimanoyama-region-treasure-hunt-guide-horizon-holidays-update/",
-   "width": 1600,
-   "height": 1000,
-   "credit": "Umair Khalid · GamesHedge"
+   "url": "https://cdn.mos.cms.futurecdn.net/jM4L8tpv2xd2JszSK9Q7vV.jpg",
+   "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
+   "width": 2320,
+   "height": 1305,
+   "credit": "Playground Games · PC Gamer"
   }
  },
  "series": {
@@ -1210,7 +1210,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/3198.webp",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "1984 Ferrari 288 GTO": {
    "name": "1984 Ferrari 288 GTO",
@@ -4539,7 +4539,7 @@
    "gameClass": "S1764",
    "imageKind": "thumb",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "2017 Nissan GT-R (R35)": {
    "name": "2017 Nissan GT-R (R35)",
@@ -6505,7 +6505,7 @@
    "gameClass": "S2835",
    "imageKind": "photo",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "2011 Ford F-150 SVT Raptor": {
    "name": "2011 Ford F-150 SVT Raptor",
@@ -6823,6 +6823,22 @@
    "gameDetail": null,
    "image": "https://forza6-db.milleni.me/img/cars/260.webp",
    "gameClass": "C490",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2024 Nissan Z NISMO": {
+   "name": "2024 Nissan Z NISMO",
+   "make": "Nissan",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "652 A",
+   "type": "Modern Sports Cars",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3921.webp",
+   "gameClass": "A652",
    "imageKind": "thumb",
    "hard": false,
    "expired": false
@@ -9324,7 +9340,7 @@
    "series": 8,
    "season": "Summer",
    "points": 15,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -9335,7 +9351,7 @@
    "series": 8,
    "season": "Summer",
    "points": 30,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -9346,7 +9362,7 @@
    "series": 8,
    "season": "Autumn",
    "points": 15,
-   "active": false,
+   "active": true,
    "detail": "",
    "guideLimited": true
   },
@@ -9357,7 +9373,7 @@
    "series": 8,
    "season": "Autumn",
    "points": 30,
-   "active": false,
+   "active": true,
    "detail": "",
    "guideLimited": true
   },
@@ -9522,7 +9538,7 @@
    "series": 8,
    "season": "Summer",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Super Hot Hatch - B Class (B 600)",
    "route": "Street: Festival Chase, Shimanoyama Charge, River Descent",
@@ -9535,7 +9551,7 @@
    "series": 8,
    "season": "Summer",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Track Toys - S1 Class (S1 800)",
    "route": "Road: Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit",
@@ -9548,14 +9564,66 @@
    "series": 8,
    "season": "Summer",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Modern Rally - B Class (B 600)",
    "route": "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble",
    "guideLimited": false
+  },
+  {
+   "name": "1977 Holden Torana A9X",
+   "kind": "Championship",
+   "event": "Claus a Scene",
+   "series": 8,
+   "season": "Autumn",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Porsche - S1 Class (S1 800)",
+   "route": "Street: Nachi Run, Hokubu Ascent, Okishinaimura Run",
+   "guideLimited": false
+  },
+  {
+   "name": "2024 Nissan Z NISMO",
+   "kind": "Championship",
+   "event": "Sports Day",
+   "series": 8,
+   "season": "Autumn",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Modern Sports Cars - A Class (A 700)",
+   "route": "Road: Coastline Sprint, Yukimi Circuit, Festival Sprint",
+   "guideLimited": false
+  },
+  {
+   "name": "1985 Porsche #185 959 Prodrive Rally Raid",
+   "kind": "Championship",
+   "event": "Monster Mash",
+   "series": 8,
+   "season": "Autumn",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Rally Monsters - S1 Class (S1 800)",
+   "route": "Dirt: Airfield Trail, Bamboo Forest Scramble, Ine Scramble",
+   "guideLimited": false
+  },
+  {
+   "name": "2022 Maserati MC20",
+   "kind": "Horizon Life - The Trial",
+   "event": "Utility Skills",
+   "series": 8,
+   "season": "Autumn",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Sports Utility Heroes - A Class (A 700)",
+   "route": "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint",
+   "guideLimited": false
   }
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-10",
  "rarityAsOf": "2026-11-02",
  "guideWeeks": {
   "1": {
@@ -12928,6 +12996,116 @@
      "Complete any Horizon Stunt Party",
      ""
     ]
+   ],
+   "Autumn": [
+    [
+     "Weekly Challenge",
+     "Nissan at the Top",
+     "Own and Drive the 2024 Nissan Z Nismo → Convert the 2024 Nissan Z Nismo into a drift car by changing the tire compound → Take a photo while drifting in the 2024 Nissan Z Nismo → Complete 2 laps at Yukimi Drift Attack in the 2024 Nissan Z Nismo",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Danger Sign",
+     "Earn at least 1 Star from Danger Signs",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "LINK Air Skills",
+     "Earn 3 LINK Air Skills",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Car Meet",
+     "Park at any Car Meet",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drift Attack",
+     "Complete 1 lap of Drift Attack",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Speed Trap",
+     "Earn at least 1 Star from Speed Traps",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Street Race",
+     "Complete a Street Race",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Wheelspin",
+     "Redeem a Wheelspin or Super Wheelspin",
+     ""
+    ],
+    [
+     "Photo Challenge",
+     "#PlayTheSubaru",
+     "Take a photo of any Subaru inside the Horizon Stadium",
+     ""
+    ],
+    [
+     "Treasure Hunt",
+     "Takashiro Region",
+     "Follow the Photo Clue to Discover the Treasure!",
+     ""
+    ],
+    [
+     "Championship",
+     "Claus a Scene",
+     "Porsche - S1 Class (S1 800)",
+     "Street: Nachi Run, Hokubu Ascent, Okishinaimura Run"
+    ],
+    [
+     "Championship",
+     "Sports Day",
+     "Modern Sports Cars - A Class (A 700)",
+     "Road: Coastline Sprint, Yukimi Circuit, Festival Sprint"
+    ],
+    [
+     "Championship",
+     "Monster Mash",
+     "Rally Monsters - S1 Class (S1 800)",
+     "Dirt: Airfield Trail, Bamboo Forest Scramble, Ine Scramble"
+    ],
+    [
+     "Horizon Life - Drift Attack",
+     "Shimanoyama Drift Attack",
+     "Modern Sports Cars - B 600 - score at least 100,000 points in one lap",
+     ""
+    ],
+    [
+     "PR Stunt - Drift Zone",
+     "Red Road",
+     "Subaru - B 600 - score at least 90,000 points",
+     ""
+    ],
+    [
+     "PR Stunt - Trailblazer",
+     "Bridge Underpasses",
+     "Subaru - B 600 - finish with at least 35 seconds remaining",
+     ""
+    ],
+    [
+     "Horizon Life - The Trial",
+     "Utility Skills",
+     "Sports Utility Heroes - A Class (A 700)",
+     "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint"
+    ],
+    [
+     "Horizon Play - Touge Showdown",
+     "Clean Showdown",
+     "Complete a Touge Showdown Championship",
+     ""
+    ]
    ]
   }
  },
@@ -13215,6 +13393,163 @@
       "https://forza.labsgg.com/series/details"
      ]
     ]
+   },
+   "Autumn": {
+    "note": "Sports Day awards the Nissan Z NISMO used in the weekly challenge. The other events have their own vehicle restrictions.",
+    "steps": [
+     [
+      5,
+      "Sports Day",
+      "Race an A 700 Modern Sports Car, such as the 2020 Toyota GR Supra. Finish first on championship points to win the Nissan required for the weekly challenge.",
+      null,
+      "Sports Day"
+     ],
+     [
+      5,
+      "Nissan at the Top",
+      "Drive the 2024 Nissan Z NISMO, change its tire compound, take a photo while drifting, then finish two laps at Yukimi Drift Attack. Complete these four chapters in order.",
+      null,
+      "Nissan at the Top"
+     ],
+     [
+      5,
+      "Monster Mash",
+      "Win the three-race dirt championship on total points in an S1 800 Rally Monster, such as the 1986 Audi #2 Audi Sport quattro S1.",
+      null,
+      "Monster Mash"
+     ],
+     [
+      5,
+      "Claus a Scene",
+      "Use an S1 800 Porsche, such as the 2023 Porsche 911 GT3 RS. Finish first on points across the three street and mountain races.",
+      null,
+      "Claus a Scene"
+     ],
+     [
+      2,
+      "#PlayTheSubaru",
+      "Drive any Subaru into Horizon Stadium and photograph it inside the stadium. The 2013 Subaru BRZ can also be used for the B-class challenges.",
+      null,
+      "#PlayTheSubaru"
+     ],
+     [
+      3,
+      "Takashiro Region",
+      "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge. Smash it with any car.",
+      null,
+      "Takashiro Region"
+     ],
+     [
+      3,
+      "Shimanoyama Drift Attack",
+      "Use a B 600 Modern Sports Car, such as the 2013 Subaru BRZ. Score at least 100,000 points in one lap of Shimanoyama Drift Attack.",
+      null,
+      "Shimanoyama Drift Attack"
+     ],
+     [
+      2,
+      "Red Road",
+      "Use a B 600 Subaru, such as the 2013 BRZ, and score at least 90,000 points in the Red Road drift zone.",
+      null,
+      "Red Road"
+     ],
+     [
+      10,
+      "Utility Skills",
+      "With a Legend wristband, enter the online Trial in an A 700 Sports Utility Hero, such as the 2018 Porsche Cayenne Turbo. Win two team races against the Unbeatable Drivatars.",
+      null,
+      "Utility Skills"
+     ]
+    ],
+    "plans": [
+     [
+      15,
+      "单人 15 分",
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     [
+      30,
+      "单人 30 分",
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ],
+     [
+      30,
+      "联机 30 分",
+      [
+       0,
+       1,
+       2,
+       8,
+       4,
+       5
+      ]
+     ]
+    ],
+    "seriesNote": "Autumn offers 53 points including one Monthly Rivals point. A clean lap in the provided Datsun at Yukimi Circuit counts once per season. If you completed it in summer, that point is already included.",
+    "links": [
+     [
+      {
+       "zh": "官方活动与奖励表",
+       "en": "Official events and rewards"
+      },
+      "https://forza.net/fh6playlists"
+     ],
+     [
+      {
+       "zh": "秋季实机任务卡",
+       "en": "Autumn in-game event cards"
+      },
+      "https://forza.labsgg.com/series/details"
+     ],
+     [
+      {
+       "zh": "运动日用车限制实机图",
+       "en": "Sports Day in-game restrictions"
+      },
+      "https://cdn.sanity.io/images/jr6fd40q/production/02c138752b6a057c09f062a32d5edaec2fa12d2c-835x1540.png"
+     ],
+     [
+      {
+       "zh": "逐项积分与目标",
+       "en": "Points and objectives"
+      },
+      "https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/"
+     ],
+     [
+      {
+       "zh": "实测路线与每周挑战",
+       "en": "Tested routes and weekly chapters"
+      },
+      "https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/"
+     ],
+     [
+      {
+       "zh": "当周任务与奖励对照",
+       "en": "Event and reward cross-check"
+      },
+      "https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/"
+     ],
+     [
+      {
+       "zh": "高城区藏宝箱实机路线",
+       "en": "Takashiro chest location and screenshots"
+      },
+      "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/"
+     ]
+    ]
    }
   }
  },
@@ -13358,6 +13693,57 @@
       "en": "Returning rewards and point thresholds"
      },
      "https://www.reddit.com/r/ForzaHorizon/comments/1y9ey2j/comment/19tfettqdtzwk/"
+    ]
+   ],
+   "Autumn": [
+    [
+     {
+      "zh": "官方活动与奖励表",
+      "en": "Official events and rewards"
+     },
+     "https://forza.net/fh6playlists"
+    ],
+    [
+     {
+      "zh": "秋季实机任务卡",
+      "en": "Autumn in-game event cards"
+     },
+     "https://forza.labsgg.com/series/details"
+    ],
+    [
+     {
+      "zh": "运动日用车限制实机图",
+      "en": "Sports Day in-game restrictions"
+     },
+     "https://cdn.sanity.io/images/jr6fd40q/production/02c138752b6a057c09f062a32d5edaec2fa12d2c-835x1540.png"
+    ],
+    [
+     {
+      "zh": "逐项积分与目标",
+      "en": "Points and objectives"
+     },
+     "https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/"
+    ],
+    [
+     {
+      "zh": "实测路线与每周挑战",
+      "en": "Tested routes and weekly chapters"
+     },
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/"
+    ],
+    [
+     {
+      "zh": "当周任务与奖励对照",
+      "en": "Event and reward cross-check"
+     },
+     "https://www.reddit.com/r/ForzaHorizon/comments/1yhir76/fh6_series_8_autumn_breakdown_and_rewards/"
+    ],
+    [
+     {
+      "zh": "高城区藏宝箱实机路线",
+      "en": "Takashiro chest location and screenshots"
+     },
+     "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/"
     ]
    ]
   },
@@ -15907,7 +16293,16 @@
    "Lake View": "湖景",
    "Farmland Curve": "农田弯路",
    "Sleighing It!": "雪橇飞驰！",
-   "Yukimi Circuit": "雪见环道赛"
+   "Yukimi Circuit": "雪见环道赛",
+   "Nissan at the Top": "顶级日产",
+   "#PlayTheSubaru": "#斯巴鲁游乐",
+   "Claus a Scene": "圣诞闹翻天",
+   "Sports Day": "运动日",
+   "Monster Mash": "怪物混战",
+   "Red Road": "红色道路",
+   "Bridge Underpasses": "桥下通道",
+   "Utility Skills": "多用技术",
+   "Clean Showdown": "利落对决"
   },
   "requirements": {
    "Bank a 10,000 point Skill Chain": "结算 10000 连续技术分",
@@ -16321,7 +16716,17 @@
    "Unlimited Offroad - A 700 - reach 85.0 mph (136.8 km/h)": "驾驶无限制越野车（A 级，最高 A 700），通过时达到 85.0 英里/时（136.8 公里/时）。",
    "Unlimited Offroad - A 700 - average 80.0 mph (128.7 km/h)": "驾驶无限制越野车（A 级，最高 A 700），区间均速达到 80.0 英里/时（128.7 公里/时）。",
    "Modern Rally - B Class (B 600)": "现代拉力赛车，B 级，最高 B 600。",
-   "1971 Datsun #46 V-Sport 1600 WTAC": "1971 达特桑 #46 V-Sport 1600 WTAC"
+   "1971 Datsun #46 V-Sport 1600 WTAC": "1971 达特桑 #46 V-Sport 1600 WTAC",
+   "Own and Drive the 2024 Nissan Z Nismo → Convert the 2024 Nissan Z Nismo into a drift car by changing the tire compound → Take a photo while drifting in the 2024 Nissan Z Nismo → Complete 2 laps at Yukimi Drift Attack in the 2024 Nissan Z Nismo": "拥有并驾驶 2024 日产 Z Nismo → 更换轮胎踏面胶料，将 2024 日产 Z Nismo 改装成漂移赛车 → 驾驶 2024 日产 Z Nismo 在漂移时拍摄一张照片 → 驾驶 2024 日产 Z Nismo 在雪见漂移冲分赛完成 2 圈",
+   "Take a photo of any Subaru inside the Horizon Stadium": "在地平线体育场内拍摄一张任意斯巴鲁的照片",
+   "Porsche - S1 Class (S1 800)": "保时捷 · S1 级（S1 800）",
+   "Modern Sports Cars - A Class (A 700)": "现代运动跑车 · A 级（A 700）",
+   "Rally Monsters - S1 Class (S1 800)": "拉力猛兽 · S1 级（S1 800）",
+   "Modern Sports Cars - B 600 - score at least 100,000 points in one lap": "现代运动跑车 · B 600 · 单圈获得至少 100,000 分",
+   "Subaru - B 600 - score at least 90,000 points": "斯巴鲁 · B 600 · 漂移得分达到 90,000 分",
+   "Subaru - B 600 - finish with at least 35 seconds remaining": "斯巴鲁 · B 600 · 冲过终点时至少剩余 35 秒",
+   "Sports Utility Heroes - A Class (A 700)": "王牌 SUV · A 级（A 700）",
+   "Complete a Touge Showdown Championship": "完成一场山道对决锦标赛"
   },
   "courses": {
    "Airfield Trail": "机场越野小径",
@@ -16500,7 +16905,11 @@
    "Street: Tokyo City Docks Charge, River Descent, Matsumi Climb": "街头竞速赛：东京码头冲锋赛、河流下坡赛、六见爬坡赛",
    "Street: Festival Chase, Shimanoyama Charge, River Descent": "街头竞速赛：嘉年华追逐赛、霜山冲锋赛、河流下坡赛",
    "Road: Yukimi Circuit, Shimanoyama Sprint, Narai-Juku Circuit": "公路竞速赛：雪见环道赛、霜山冲刺赛、奈良井宿环道赛",
-   "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble": "泥地竞速赛：鲷鱼烧攀爬赛、樱花园径道赛、地平线体育场攀爬赛"
+   "Dirt: Taiyaki Scramble, Cherry Field Trail, Horizon Stadium Scramble": "泥地竞速赛：鲷鱼烧攀爬赛、樱花园径道赛、地平线体育场攀爬赛",
+   "Street: Nachi Run, Hokubu Ascent, Okishinaimura Run": "街头竞速赛：那智山道赛、北部上坡赛、兴志内村山道赛",
+   "Road: Coastline Sprint, Yukimi Circuit, Festival Sprint": "公路竞速赛：海岸线冲刺赛、雪见环道赛、嘉年华冲刺赛",
+   "Dirt: Airfield Trail, Bamboo Forest Scramble, Ine Scramble": "泥地竞速赛：机场径道赛、竹林攀爬赛、伊根攀爬赛",
+   "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint": "公路竞速赛：四季彩冲刺赛、立山黑部冲刺赛、维纳斯冲刺赛"
   },
   "kinds": {
    "Monthly Rivals": "每月劲敌",
@@ -16998,7 +17407,18 @@
    "Use an S2 900 Extreme Track Toy, such as the 2020 Lamborghini Essenza SCV12, and set a time of 1:00.000 or faster.": "驾驶 S2 级极限赛道玩具（最高 S2 900），例如 2020 兰博基尼 Essenza SCV12，在 1:00.000 以内跑完一圈。",
    "Enter the online Trial with the Legend wristband and a B 600 Modern Rally car, such as the 2011 Subaru WRX STI. Win two team races against the unbeatable Drivatars.": "取得传奇腕带后，驾驶 B 级现代拉力赛车（最高 B 600），例如 2011 斯巴鲁 WRX STI，进入在线终极考验。与队友合力战胜最高难度的 AI，三局两胜。",
    "The Volkswagen is required for the weekly chapters. Select an event below to check its own vehicle restriction and points.": "只有每周四章指定驾驶这辆大众。其他项目请按各自的车辆限制选车。",
-   "Summer offers 58 points including its Monthly Rivals point. The monthly clean lap awards one point to each of the four seasons, so the series total can reach 61 in week one. The 120-point car requires further weeks.": "夏季共有 58 分，其中已含本周的 1 分每月劲敌。完成每月劲敌的干净圈会给四季各记 1 分，因此第一周赛季总积分最高可达 61 分，可以领取 60 分车辆；120 分奖励需要继续参加后续季节。"
+   "Summer offers 58 points including its Monthly Rivals point. The monthly clean lap awards one point to each of the four seasons, so the series total can reach 61 in week one. The 120-point car requires further weeks.": "夏季共有 58 分，其中已含本周的 1 分每月劲敌。完成每月劲敌的干净圈会给四季各记 1 分，因此第一周赛季总积分最高可达 61 分，可以领取 60 分车辆；120 分奖励需要继续参加后续季节。",
+   "Race an A 700 Modern Sports Car, such as the 2020 Toyota GR Supra. Finish first on championship points to win the Nissan required for the weekly challenge.": "驾驶 A 700 的现代运动跑车参赛，例如 2020 丰田 GR Supra。三场公路赛总积分第一即可赢得每周挑战指定的日产。",
+   "Drive the 2024 Nissan Z NISMO, change its tire compound, take a photo while drifting, then finish two laps at Yukimi Drift Attack. Complete these four chapters in order.": "驾驶 2024 日产 Z NISMO，更换轮胎踏面胶料，漂移时拍照，最后在雪见漂移冲分赛完成两圈。四章要按顺序完成。",
+   "Win the three-race dirt championship on total points in an S1 800 Rally Monster, such as the 1986 Audi #2 Audi Sport quattro S1.": "驾驶 S1 800 的拉力猛兽，例如 1986 奥迪 #2 Audi Sport quattro S1，在三场泥地赛中取得总积分第一。",
+   "Use an S1 800 Porsche, such as the 2023 Porsche 911 GT3 RS. Finish first on points across the three street and mountain races.": "驾驶 S1 800 的保时捷，例如 2023 保时捷 911 GT3 RS，在三场街头与山道赛事中取得总积分第一。",
+   "Drive any Subaru into Horizon Stadium and photograph it inside the stadium. The 2013 Subaru BRZ can also be used for the B-class challenges.": "把任意一辆斯巴鲁开进地平线体育场，在场内拍照。2013 斯巴鲁 BRZ 还可用于本周 B 级挑战。",
+   "Use a B 600 Modern Sports Car, such as the 2013 Subaru BRZ. Score at least 100,000 points in one lap of Shimanoyama Drift Attack.": "驾驶 B 600 的现代运动跑车，例如 2013 斯巴鲁 BRZ，在霜山漂移冲分赛的单圈内拿到至少 100,000 分。",
+   "Use a B 600 Subaru, such as the 2013 BRZ, and score at least 90,000 points in the Red Road drift zone.": "驾驶 B 600 的斯巴鲁，例如 2013 年的 BRZ，在红色道路漂移区域拿到至少 90,000 分。",
+   "With a Legend wristband, enter the online Trial in an A 700 Sports Utility Hero, such as the 2018 Porsche Cayenne Turbo. Win two team races against the Unbeatable Drivatars.": "取得传奇腕带，驾驶 A 700 的王牌 SUV，例如 2018 保时捷 Cayenne Turbo，参加线上终极考验。与队友战胜最高难度的 AI，三局两胜。",
+   "Sports Day awards the Nissan Z NISMO used in the weekly challenge. The other events have their own vehicle restrictions.": "先完成「运动日」就能拿到每周挑战指定的日产 Z NISMO，其余活动按各自的车辆限制选车。",
+   "Autumn offers 53 points including one Monthly Rivals point. A clean lap in the provided Datsun at Yukimi Circuit counts once per season. If you completed it in summer, that point is already included.": "秋季共有 53 分，其中包含每月劲敌的 1 分。驾驶指定的 Datsun 在雪见环道赛完成干净利落单圈，四季各记 1 分。如果夏季已经完成，秋季无需重跑。",
+   "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge. Smash it with any car.": "从曾尔环道赛向西出发，第一个路口右转。沿碎石路绕到农田北侧，顺土路上坡，登顶后左转，沿山脊开到梯田上方的宝箱处。驾驶任意车辆撞开即可。"
   },
   "source": {
    "locale": "zh-CN",
@@ -17016,7 +17436,11 @@
      "https://forza.net/news/forza-horizon-6-series-8",
      "https://forza.labsgg.com/series/details",
      "https://www.reddit.com/r/forza/comments/1ybytow/fh6_summer_information_thread_series_8/",
-     "https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/"
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1ybuz2l/fh6_series_8_summer_festival_playlist_guide/",
+     "https://forza.net/fh6playlists",
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/",
+     "https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/",
+     "https://cdn.sanity.io/images/jr6fd40q/production/02c138752b6a057c09f062a32d5edaec2fa12d2c-835x1540.png"
     ]
    }
   }
@@ -25705,6 +26129,123 @@
      "note": {
       "zh": "用指定的 Datsun 在雪见环道赛完成一圈有效成绩：禁止碰撞和倒转。四季各记 1 分，赛季共 4 分。",
       "en": "Set a clean lap in the provided Datsun without collisions or rewinds. One point is credited to each season, four for the series."
+     }
+    }
+   },
+   "Autumn": {
+    "Nissan at the Top": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Danger Sign": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-10"
+    },
+    "LINK Air Skills": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-11"
+    },
+    "Car Meet": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-12"
+    },
+    "Drift Attack": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-13"
+    },
+    "Speed Trap": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-14"
+    },
+    "Street Race": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-15"
+    },
+    "Wheelspin": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-16"
+    },
+    "#PlayTheSubaru": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Takashiro Region": {
+     "note": {
+      "zh": "从曾尔环道赛往西，第一个路口右转，绕到农田北侧上山。到山顶左转，沿山脊撞开宝箱可得 3 分。",
+      "en": "Go west from Soni Circuit and take the first right. Climb from the north side of the fields, turn left at the top and smash the chest on the ridge for 3 points."
+     }
+    },
+    "Claus a Scene": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Sports Day": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Monster Mash": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Shimanoyama Drift Attack": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Red Road": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Bridge Underpasses": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Utility Skills": {
+     "note": {
+      "zh": "完成可得 10 分。",
+      "en": "Complete this event for 10 points."
+     }
+    },
+    "Clean Showdown": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
      }
     }
    }
