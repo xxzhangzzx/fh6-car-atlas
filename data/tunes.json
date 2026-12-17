@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03",
+ "asOf": "2026-12-17",
  "cars": [
   {
    "name": "1968 Abarth 595 esseesse",
@@ -5065,7 +5065,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -5268,7 +5268,7 @@
     "details": "作者优先推荐的街赛选择之一。",
     "detailsEn": "Among the author's preferred street-race options.",
     "sources": [
-     331,
+     401,
      284
     ],
     "creatorPick": true
@@ -5284,7 +5284,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     334
+     402
     ],
     "creatorPick": true
    },
@@ -5299,7 +5299,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -5510,7 +5510,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -5627,7 +5627,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     331,
+     401,
      188
     ],
     "detailsEn": "Easy to drive",
@@ -5793,7 +5793,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -5825,7 +5825,7 @@
     "tire": "Rally",
     "details": "易上手",
     "sources": [
-     328,
+     405,
      211
     ],
     "detailsEn": "Easy to drive",
@@ -6201,7 +6201,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -6216,7 +6216,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -6643,7 +6643,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    },
@@ -6789,7 +6789,7 @@
     "tire": "Rally",
     "details": "较适合直线较长的路段。",
     "sources": [
-     331,
+     401,
      284,
      160
     ],
@@ -7049,7 +7049,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -7064,7 +7064,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     334
+     402
     ],
     "creatorPick": true
    },
@@ -7320,7 +7320,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -7944,7 +7944,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -8393,7 +8393,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -9466,7 +9466,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -9630,7 +9630,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -9645,7 +9645,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -10268,7 +10268,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -11440,7 +11440,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -11455,7 +11455,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     334
+     402
     ],
     "creatorPick": true
    }
@@ -11471,7 +11471,7 @@
     "tire": "Rally",
     "details": "易上手",
     "sources": [
-     331,
+     401,
      60
     ],
     "detailsEn": "Easy to drive",
@@ -11730,7 +11730,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    },
@@ -11745,7 +11745,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -12113,7 +12113,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     329,
+     406,
      68
     ],
     "detailsEn": "Easy to drive",
@@ -12597,7 +12597,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -13871,7 +13871,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -14198,7 +14198,7 @@
     "tire": "Rally",
     "details": "易上手",
     "sources": [
-     328,
+     405,
      84
     ],
     "detailsEn": "Easy to drive",
@@ -14659,7 +14659,7 @@
     "details": "小型街赛车，适合有长直线的赛道。",
     "detailsEn": "Small street-race car with useful top end for longer straights.",
     "sources": [
-     331,
+     401,
      284
     ],
     "creatorPick": true
@@ -14675,7 +14675,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -14690,7 +14690,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -14705,7 +14705,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -14803,7 +14803,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     332,
+     404,
      86
     ],
     "detailsEn": "Easy to drive",
@@ -14872,7 +14872,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -14967,7 +14967,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -15405,7 +15405,7 @@
     "details": "作者推荐为本周易上手的强势选项。",
     "detailsEn": "A strong, easy-to-drive pick in the author's event test.",
     "sources": [
-     328,
+     405,
      284
     ],
     "creatorPick": true
@@ -15421,7 +15421,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -15652,7 +15652,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     332,
+     404,
      95
     ],
     "detailsEn": "Easy to drive",
@@ -15955,7 +15955,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     334
+     402
     ],
     "creatorPick": true
    },
@@ -15970,7 +15970,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -16206,7 +16206,7 @@
     "tire": "Rally",
     "details": "用于公路竞速。",
     "sources": [
-     331,
+     401,
      319
     ],
     "creatorPick": true
@@ -16362,7 +16362,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -16377,7 +16377,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -16392,7 +16392,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -16407,7 +16407,7 @@
     "details": "易上手 · 环道取向",
     "detailsEn": "Easy to drive · Circuit-focused",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -16422,7 +16422,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -16437,7 +16437,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -16572,7 +16572,7 @@
     "details": "全能但尤其擅长加速，弯多路段也适用。",
     "detailsEn": "All-round option with a particular strength in acceleration.",
     "sources": [
-     331,
+     401,
      284
     ],
     "creatorPick": true
@@ -16588,7 +16588,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -16603,7 +16603,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     334
+     402
     ],
     "creatorPick": true
    },
@@ -16649,7 +16649,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     335,
+     403,
      102
     ],
     "detailsEn": "Easy to drive",
@@ -17230,7 +17230,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -17246,7 +17246,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     332,
+     404,
      106
     ],
     "detailsEn": "Easy to drive",
@@ -17406,7 +17406,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -18067,7 +18067,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -18309,7 +18309,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -19258,11 +19258,11 @@
     "tuner": "tenbreaths",
     "discipline": "Cross Country",
     "drive": "AWD",
-    "tire": "",
+    "tire": "Stock Rally",
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     333
+     409
     ],
     "creatorPick": true
    }
@@ -19278,7 +19278,7 @@
     "tire": "Rally",
     "details": "易上手",
     "sources": [
-     328,
+     405,
      126
     ],
     "detailsEn": "Easy to drive",
@@ -20062,7 +20062,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -20548,7 +20548,7 @@
     "details": "易上手 · 冲刺取向",
     "detailsEn": "Easy to drive · Sprint-focused",
     "sources": [
-     324
+     410
     ],
     "creatorPick": true
    }
@@ -21096,7 +21096,7 @@
     "tire": "Rally",
     "details": "偏冲刺，入门友好。",
     "sources": [
-     328,
+     405,
      284,
      144
     ],
@@ -21346,7 +21346,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -21541,7 +21541,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -21719,7 +21719,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -22438,7 +22438,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     332,
+     414,
      159
     ],
     "detailsEn": "Easy to drive",
@@ -22909,7 +22909,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -23908,7 +23908,7 @@
     "tire": "Rally",
     "details": "偏操控与过弯。",
     "sources": [
-     328,
+     405,
      284,
      180
     ],
@@ -24700,7 +24700,7 @@
     "details": "作者列为好开且适合本周赛道的方案。",
     "detailsEn": "Listed as easy to drive and strong for this event.",
     "sources": [
-     328,
+     405,
      284
     ],
     "creatorPick": true
@@ -24837,7 +24837,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -24945,7 +24945,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -24960,7 +24960,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -25463,7 +25463,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     325
+     411
     ],
     "creatorPick": true
    },
@@ -25478,7 +25478,7 @@
     "details": "易上手 · 冲刺取向",
     "detailsEn": "Easy to drive · Sprint-focused",
     "sources": [
-     325
+     411
     ],
     "creatorPick": true
    },
@@ -25493,7 +25493,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    },
@@ -26280,7 +26280,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -26380,7 +26380,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -26492,7 +26492,7 @@
     "tire": "Rally",
     "details": "偏冲刺；作者提醒适合有一定操作基础的玩家。",
     "sources": [
-     326,
+     400,
      284,
      208
     ],
@@ -26672,7 +26672,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    },
@@ -27390,7 +27390,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -27932,7 +27932,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     325
+     411
     ],
     "creatorPick": true
    },
@@ -27947,7 +27947,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     336
+     412
     ],
     "creatorPick": true
    }
@@ -27963,7 +27963,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     332,
+     404,
      224
     ],
     "detailsEn": "Easy to drive",
@@ -28072,7 +28072,7 @@
     "details": "较难驾驭",
     "detailsEn": "Challenging to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -28459,7 +28459,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -29390,7 +29390,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -29515,7 +29515,7 @@
     "tire": "Offroad",
     "details": "易上手",
     "sources": [
-     329,
+     406,
      243
     ],
     "detailsEn": "Easy to drive",
@@ -29837,7 +29837,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -31128,7 +31128,7 @@
     "details": "泥地调教；作者也用于本周三项特技，含曾尔计时赛。",
     "detailsEn": "Dirt tune the author recommends for all three weekly stunts, including Soni Time Attack.",
     "sources": [
-     332,
+     404,
      284
     ],
     "creatorPick": true
@@ -32487,7 +32487,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -32795,7 +32795,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -33388,7 +33388,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -33483,7 +33483,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -33835,7 +33835,7 @@
     "details": "过弯顺、操控取向；作者觉得比 2020 R8 好开。",
     "detailsEn": "Smooth handling option which the author finds easier than the 2020 R8.",
     "sources": [
-     326,
+     400,
      284
     ],
     "creatorPick": true
@@ -33851,7 +33851,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    },
@@ -33866,7 +33866,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -34095,7 +34095,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -34398,7 +34398,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -34596,7 +34596,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -34611,7 +34611,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -34679,11 +34679,11 @@
     "tuner": "tenbreaths",
     "discipline": "Dirt",
     "drive": "AWD",
-    "tire": "",
+    "tire": "Stock Rally",
     "details": "较难驾驭",
     "detailsEn": "Challenging to drive",
     "sources": [
-     337
+     413
     ],
     "creatorPick": true
    }
@@ -34887,7 +34887,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -35816,7 +35816,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -36831,7 +36831,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    },
@@ -36846,7 +36846,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     333
+     409
     ],
     "creatorPick": true
    },
@@ -36857,11 +36857,11 @@
     "tuner": "tenbreaths",
     "discipline": "Dirt",
     "drive": "AWD",
-    "tire": "",
+    "tire": "Stock Rally",
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -37111,7 +37111,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -37534,7 +37534,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -37549,7 +37549,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -38314,7 +38314,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -38754,7 +38754,7 @@
     "details": "作者列为容易驾驶且有竞争力的选项。",
     "detailsEn": "Listed by the author as easy to drive and competitive.",
     "sources": [
-     326,
+     400,
      284
     ],
     "creatorPick": true
@@ -39376,7 +39376,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -40672,7 +40672,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -40687,7 +40687,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -40782,7 +40782,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -41096,7 +41096,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -41210,7 +41210,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -41706,7 +41706,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -41721,7 +41721,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -42493,7 +42493,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    },
@@ -42687,7 +42687,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -43582,7 +43582,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -43748,7 +43748,7 @@
     "details": "偏冲刺；适用标准版，注意区分欢迎包车型。",
     "detailsEn": "Sprint-biased; the regular car, separate from the Welcome Pack version.",
     "sources": [
-     328,
+     405,
      284
     ],
     "creatorPick": true
@@ -43952,7 +43952,7 @@
     "details": "作者推荐为本周易驾驶选项。",
     "detailsEn": "Listed as a strong and easy-to-drive event option.",
     "sources": [
-     328,
+     405,
      284
     ],
     "creatorPick": true
@@ -43968,7 +43968,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -44414,7 +44414,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -44576,7 +44576,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    },
@@ -44591,7 +44591,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     336
+     412
     ],
     "creatorPick": true
    }
@@ -45464,7 +45464,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -45479,7 +45479,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    },
@@ -45494,7 +45494,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -45647,7 +45647,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -45662,7 +45662,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -45854,7 +45854,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -46346,7 +46346,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -47104,7 +47104,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    }
@@ -47756,7 +47756,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -47771,7 +47771,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -48161,7 +48161,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -48282,7 +48282,7 @@
     "details": "后驱公路方案。",
     "detailsEn": "Rear-wheel-drive road setup.",
     "sources": [
-     326,
+     400,
      284
     ],
     "creatorPick": true
@@ -48408,7 +48408,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -49776,7 +49776,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -50852,7 +50852,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -50867,7 +50867,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -51734,7 +51734,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     333
+     409
     ],
     "creatorPick": true
    }
@@ -51777,7 +51777,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -51792,7 +51792,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    },
@@ -51807,7 +51807,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -52103,7 +52103,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -52280,7 +52280,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -52515,7 +52515,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -52638,7 +52638,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -53909,7 +53909,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -53924,7 +53924,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -53939,7 +53939,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -54837,7 +54837,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -55182,7 +55182,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -55197,7 +55197,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -55279,7 +55279,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -55627,7 +55627,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -55642,7 +55642,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -55698,7 +55698,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -56823,7 +56823,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -58085,7 +58085,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -58724,7 +58724,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     330
+     407
     ],
     "creatorPick": true
    }
@@ -58810,7 +58810,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -59272,7 +59272,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -59434,7 +59434,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -60054,7 +60054,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -60069,7 +60069,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    }
@@ -60624,7 +60624,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -61467,7 +61467,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -61562,7 +61562,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -61750,7 +61750,7 @@
     "details": "中等难度",
     "detailsEn": "Moderate difficulty",
     "sources": [
-     326
+     400
     ],
     "creatorPick": true
    },
@@ -61765,7 +61765,7 @@
     "details": "中等难度 · 冲刺取向",
     "detailsEn": "Moderate difficulty · Sprint-focused",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -61888,7 +61888,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    },
@@ -62100,7 +62100,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -62281,7 +62281,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     331
+     401
     ],
     "creatorPick": true
    },
@@ -62734,7 +62734,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    },
@@ -62749,7 +62749,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -63306,7 +63306,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -63633,7 +63633,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     335
+     403
     ],
     "creatorPick": true
    }
@@ -63758,7 +63758,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    },
@@ -63773,7 +63773,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -64189,7 +64189,7 @@
     "details": "较难驾驭",
     "detailsEn": "Challenging to drive",
     "sources": [
-     328
+     405
     ],
     "creatorPick": true
    }
@@ -64547,7 +64547,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     327
+     408
     ],
     "creatorPick": true
    }
@@ -64796,7 +64796,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -64813,7 +64813,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     329
+     406
     ],
     "creatorPick": true
    }
@@ -64830,7 +64830,7 @@
     "details": "易上手",
     "detailsEn": "Easy to drive",
     "sources": [
-     332
+     404
     ],
     "creatorPick": true
    }
@@ -66745,6 +66745,66 @@
   {
    "url": "https://www.vgover.com/news/243399",
    "name": "电玩帮"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=1049355041",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=1723447066",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=948968320",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=971573382",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=1319912468",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=772328135",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=1055367633",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=594355599",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=2075096067",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=1806171543",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=680974124",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=652029204",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=394253104",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1TQm-IcF0zaFUiLlmnzs7i6yXTmTd-8Tz35DSrZTTBNQ/edit?gid=425023546",
+   "name": "tenbreaths (ollumi) · Google Sheets"
+  },
+  {
+   "url": "https://www.reddit.com/r/ForzaHorizon/comments/1xcjjtr/series_6_horizon_meets_playlist_3_winter/",
+   "name": "tenbreaths (ollumi) · Series 6 Winter competitive tunes"
   }
  ]
 }

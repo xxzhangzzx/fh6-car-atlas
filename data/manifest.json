@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-10T17:22:24+00:00",
+  "generatedAt": "2026-12-17T17:07:42+00:00",
   "datasets": {
     "catalog": {
       "file": "catalog.json",
-      "sha256": "10ef90b0172c77934480eca96f7f204aaff0e284aa35b6733720fd243c13a714",
-      "bytes": 768558,
+      "sha256": "24ccbf26a45e1ad6c03a33c3f71a0069b55dcf00608ad409fbabdf893cf1d5b9",
+      "bytes": 786646,
       "core": true
     },
     "tunes": {
       "file": "tunes.json",
-      "sha256": "7fd8134534fd14cb71e9420dad6956cd808991eb6bbea11e755d4d47e675269b",
-      "bytes": 1354958,
+      "sha256": "8eb8c27a66d14c038fe89ccb763bb6558f3fd50305b746c140c070cd6109b6a6",
+      "bytes": 1357636,
       "core": false
     },
     "recommendations": {
       "file": "recommendations.json",
-      "sha256": "5e49ae73ee243c62c920614197978f411a772c486aa6ab99dd16065af85fba48",
-      "bytes": 714561,
+      "sha256": "a74df02584fd17f5053ff1df5e0e00c9c7533aedfcfda60be2e6a11c475f950e",
+      "bytes": 726786,
       "core": false
     },
     "i18n": {

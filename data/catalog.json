@@ -1,32 +1,5 @@
 {
- "weeklyTreasureChest": {
-  "id": "chest-s8-autumn",
-  "layer": "Treasure Chests",
-  "x": 1371,
-  "y": 626,
-  "radius": 7,
-  "series": 8,
-  "season": "Autumn",
-  "name": [
-   "高城区藏宝箱 · S8 秋季",
-   "Takashiro treasure chest · S8 Autumn"
-  ],
-  "note": [
-   "从曾尔环道赛向西出发，第一个路口右转。沿碎石路绕到农田北侧，顺土路上坡，登顶后左转，沿山脊开到梯田上方的宝箱处。",
-   "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge."
-  ],
-  "sources": [
-   "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
-   "https://www.youtube.com/watch?v=qdYlJooI0SE"
-  ],
-  "photo": {
-   "url": "https://cdn.mos.cms.futurecdn.net/jM4L8tpv2xd2JszSK9Q7vV.jpg",
-   "source": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
-   "width": 2320,
-   "height": 1305,
-   "credit": "Playground Games · PC Gamer"
-  }
- },
+ "weeklyTreasureChest": null,
  "series": {
   "1": {
    "name": "欢迎来到日本",
@@ -1129,7 +1102,7 @@
    "imageKind": "photo",
    "backupImage": "https://forza6-db.milleni.me/img/cars/1295.webp",
    "hard": true,
-   "expired": true
+   "expired": false
   },
   "1982 Porsche 911 Turbo 3.3": {
    "name": "1982 Porsche 911 Turbo 3.3",
@@ -4539,7 +4512,7 @@
    "gameClass": "S1764",
    "imageKind": "thumb",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "2017 Nissan GT-R (R35)": {
    "name": "2017 Nissan GT-R (R35)",
@@ -6521,7 +6494,7 @@
    "gameClass": "C480",
    "imageKind": "photo",
    "hard": true,
-   "expired": false
+   "expired": true
   },
   "1973 Land Rover Range Rover": {
    "name": "1973 Land Rover Range Rover",
@@ -6839,6 +6812,54 @@
    "gameDetail": null,
    "image": "https://forza6-db.milleni.me/img/cars/3921.webp",
    "gameClass": "A652",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1992 Honda NSX-R": {
+   "name": "1992 Honda NSX-R",
+   "make": "Honda",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "572 B",
+   "type": "Retro Sports Cars",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/412.webp",
+   "gameClass": "B572",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "1968 Alfa Romeo 33 Stradale": {
+   "name": "1968 Alfa Romeo 33 Stradale",
+   "make": "Alfa Romeo",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "593 B",
+   "type": "Classic Racers",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/1549.webp",
+   "gameClass": "B593",
+   "imageKind": "thumb",
+   "hard": false,
+   "expired": false
+  },
+  "2019 Zenvo TSR-S": {
+   "name": "2019 Zenvo TSR-S",
+   "make": "Zenvo",
+   "routes": "Autoshow, Wheelspin",
+   "pack": "",
+   "class": "906 R",
+   "type": "Hypercars",
+   "rarity": "",
+   "gameSource": "Autoshow",
+   "gameDetail": null,
+   "image": "https://forza6-db.milleni.me/img/cars/3212.webp",
+   "gameClass": "R906",
    "imageKind": "thumb",
    "hard": false,
    "expired": false
@@ -9362,7 +9383,7 @@
    "series": 8,
    "season": "Autumn",
    "points": 15,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -9373,7 +9394,7 @@
    "series": 8,
    "season": "Autumn",
    "points": 30,
-   "active": true,
+   "active": false,
    "detail": "",
    "guideLimited": true
   },
@@ -9384,7 +9405,7 @@
    "series": 8,
    "season": "Winter",
    "points": 15,
-   "active": false,
+   "active": true,
    "detail": "",
    "guideLimited": true
   },
@@ -9395,7 +9416,7 @@
    "series": 8,
    "season": "Winter",
    "points": 30,
-   "active": false,
+   "active": true,
    "detail": "",
    "guideLimited": true
   },
@@ -9577,7 +9598,7 @@
    "series": 8,
    "season": "Autumn",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Porsche - S1 Class (S1 800)",
    "route": "Street: Nachi Run, Hokubu Ascent, Okishinaimura Run",
@@ -9590,7 +9611,7 @@
    "series": 8,
    "season": "Autumn",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Modern Sports Cars - A Class (A 700)",
    "route": "Road: Coastline Sprint, Yukimi Circuit, Festival Sprint",
@@ -9603,7 +9624,7 @@
    "series": 8,
    "season": "Autumn",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Rally Monsters - S1 Class (S1 800)",
    "route": "Dirt: Airfield Trail, Bamboo Forest Scramble, Ine Scramble",
@@ -9616,14 +9637,66 @@
    "series": 8,
    "season": "Autumn",
    "points": null,
-   "active": true,
+   "active": false,
    "detail": "",
    "requirement": "Sports Utility Heroes - A Class (A 700)",
    "route": "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint",
    "guideLimited": false
+  },
+  {
+   "name": "1992 Honda NSX-R",
+   "kind": "Collectibles",
+   "event": "Holiday Spirit",
+   "series": 8,
+   "season": "Winter",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Smash 15 Holiday Tree Collectibles at the Horizon Stadium",
+   "route": "",
+   "guideLimited": false
+  },
+  {
+   "name": "2017 Ford GT",
+   "kind": "Championship",
+   "event": "Up to Snow Good",
+   "series": 8,
+   "season": "Winter",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Total AWD - B Class (B 600)",
+   "route": "Cross Country: Wind Farm Cross Country, Soni Highlands Cross Country, Oka Cross Country Circuit",
+   "guideLimited": false
+  },
+  {
+   "name": "1968 Alfa Romeo 33 Stradale",
+   "kind": "Championship",
+   "event": "Not So Silent Nights",
+   "series": 8,
+   "season": "Winter",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Retro Super Saloons - B Class (B 600)",
+   "route": "Street: Matsumi Climb, Minami Chase, Rainbow Bridge Descent",
+   "guideLimited": false
+  },
+  {
+   "name": "2019 Zenvo TSR-S",
+   "kind": "Horizon Life - The Trial",
+   "event": "Mistle-toe to toe Racing",
+   "series": 8,
+   "season": "Winter",
+   "points": null,
+   "active": true,
+   "detail": "",
+   "requirement": "Mitsubishi - B Class (B 600)",
+   "route": "Road: Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit",
+   "guideLimited": false
   }
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-17",
  "rarityAsOf": "2026-11-02",
  "guideWeeks": {
   "1": {
@@ -13106,6 +13179,122 @@
      "Complete a Touge Showdown Championship",
      ""
     ]
+   ],
+   "Winter": [
+    [
+     "Weekly Challenge",
+     "Rallying Challenge",
+     "Own and Drive the 2011 Subaru WRX STI → Earn 3 Ultimate Wreckage Skills in the 2011 Subaru WRX STI → Win a Dirt Race in the 2011 Subaru WRX STI → Earn 4 Stars at Danger Signs in the 2011 Subaru WRX STI",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Road Race",
+     "Complete a Road Race",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Clean Racing Skills",
+     "Earn 3 Clean Racing Skills",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drift Skills",
+     "Earn 3 Drift or E-Drift Skills",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Speed Skills",
+     "Earn 3 Speed Skills",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Rivals",
+     "Beat a Rival's Ghost",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drift Attack",
+     "Complete 1 lap of Drift Attack",
+     ""
+    ],
+    [
+     "Daily Challenge",
+     "Drift Zone",
+     "Earn at least 1 Star from Drift Zones",
+     ""
+    ],
+    [
+     "Photo Challenge",
+     "#CastleInTheSnow",
+     "Take a photo of any Porsche at Hirosaki Castle",
+     ""
+    ],
+    [
+     "Collectibles",
+     "Holiday Spirit",
+     "Smash 15 Holiday Tree Collectibles at the Horizon Stadium",
+     ""
+    ],
+    [
+     "EventLab",
+     "FCG Creative Clash Boardwalk",
+     "Complete Twisted Knot’s EventLab in any B-class car (B 600). EventLab share code 744 293 782.",
+     ""
+    ],
+    [
+     "Championship",
+     "Up to Snow Good",
+     "Total AWD - B Class (B 600)",
+     "Cross Country: Wind Farm Cross Country, Soni Highlands Cross Country, Oka Cross Country Circuit"
+    ],
+    [
+     "Championship",
+     "Not So Silent Nights",
+     "Retro Super Saloons - B Class (B 600)",
+     "Street: Matsumi Climb, Minami Chase, Rainbow Bridge Descent"
+    ],
+    [
+     "Horizon Life - Time Attack",
+     "Yukimi Time Attack",
+     "Super Hot Hatch - B 600 - 01:10.000 or faster",
+     ""
+    ],
+    [
+     "Horizon Life - Time Attack",
+     "Soni Time Attack",
+     "Super Hot Hatch - B 600 - 01:05.000 or faster",
+     ""
+    ],
+    [
+     "PR Stunt - Danger Sign",
+     "Seaside Heights",
+     "Classic Muscle - C 500 - jump 393.7 ft (120.0 m)",
+     ""
+    ],
+    [
+     "PR Stunt - Speed Trap",
+     "Main Street",
+     "Classic Muscle - C 500 - reach 105.0 mph (169.0 km/h)",
+     ""
+    ],
+    [
+     "PR Stunt - Speed Zone",
+     "Matsumi Curve",
+     "Classic Muscle - C 500 - average 75.0 mph (120.7 km/h)",
+     ""
+    ],
+    [
+     "Horizon Life - The Trial",
+     "Mistle-toe to toe Racing",
+     "Mitsubishi - B Class (B 600)",
+     "Road: Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit"
+    ]
    ]
   }
  },
@@ -13550,6 +13739,142 @@
       "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/"
      ]
     ]
+   },
+   "Winter": {
+    "note": "The 2011 Subaru WRX STI is the weekly challenge car. The B-class retro saloon used for Not So Silent Nights also qualifies for the EventLab.",
+    "steps": [
+     [
+      5,
+      "Rallying Challenge",
+      "Drive the 2011 Subaru WRX STI. Earn three Ultimate Wreckage Skills, win one dirt race, then earn four stars in total at Danger Signs. Repeating a jump counts.",
+      null,
+      "Rallying Challenge"
+     ],
+     [
+      5,
+      "Up to Snow Good",
+      "Select a B 600 Total AWD car, such as the 2018 Mercedes-Benz X-Class. Win the cross-country championship on total points across its three races.",
+      null,
+      "Up to Snow Good"
+     ],
+     [
+      5,
+      "Not So Silent Nights",
+      "Enter a B 600 Retro Super Saloon, such as the 1990 Mercedes-Benz 190E 2.5-16 Evolution II. Take first on championship points across the three races.",
+      null,
+      "Not So Silent Nights"
+     ],
+     [
+      5,
+      "FCG Creative Clash Boardwalk",
+      "Use any B-class car, including the Mercedes from the retro saloon championship. Finish the FCG Creative Clash Boardwalk event by Twisted Knot.",
+      null,
+      "FCG Creative Clash Boardwalk"
+     ],
+     [
+      3,
+      "Holiday Spirit",
+      "Enter Horizon Stadium in any car and smash 15 Holiday Trees among the decorations inside.",
+      null,
+      "Holiday Spirit"
+     ],
+     [
+      2,
+      "#CastleInTheSnow",
+      "Take any Porsche to Hirosaki Castle and photograph the car at the castle.",
+      null,
+      "#CastleInTheSnow"
+     ],
+     [
+      3,
+      "Soni Time Attack",
+      "Set a lap of 01:05.000 or faster at Soni Time Attack in a B 600 Super Hot Hatch, such as the 2013 Mercedes-Benz A 45 AMG.",
+      null,
+      "Soni Time Attack"
+     ],
+     [
+      2,
+      "Seaside Heights",
+      "Use a C 500 Classic Muscle car, such as the 1979 Chevrolet Camaro Z28. Jump at least 120.0 m at Seaside Heights.",
+      null,
+      "Seaside Heights"
+     ],
+     [
+      10,
+      "Mistle-toe to toe Racing",
+      "With a Legend wristband, enter the Trial in a B 600 Mitsubishi such as the 2004 Lancer Evolution VIII MR. Help the team win two races against Unbeatable Drivatars.",
+      null,
+      "Mistle-toe to toe Racing"
+     ]
+    ],
+    "plans": [
+     [
+      15,
+      "单人 15 分",
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     [
+      30,
+      "单人 30 分",
+      [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ]
+     ],
+     [
+      30,
+      "联机 30 分",
+      [
+       0,
+       1,
+       2,
+       8,
+       4,
+       5
+      ]
+     ]
+    ],
+    "seriesNote": "Winter offers 55 points, including one Monthly Rivals point. Complete a clean lap at Yukimi Circuit in the provided Datsun. A valid lap earlier in this series already counts for winter.",
+    "links": [
+     [
+      {
+       "zh": "官方活动与奖励表",
+       "en": "Official events and rewards"
+      },
+      "https://forza.net/fh6playlists"
+     ],
+     [
+      {
+       "zh": "官方赛季公告",
+       "en": "Official series announcement"
+      },
+      "https://forza.net/news/forza-horizon-6-series-8"
+     ],
+     [
+      {
+       "zh": "冬季实机与逐项攻略",
+       "en": "Winter in-game objectives and route guide"
+      },
+      "https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/"
+     ],
+     [
+      {
+       "zh": "当周积分、任务与奖车",
+       "en": "Weekly points, tasks and reward cars"
+      },
+      "https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/"
+     ]
+    ]
    }
   }
  },
@@ -13744,6 +14069,36 @@
       "en": "Takashiro chest location and screenshots"
      },
      "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/"
+    ]
+   ],
+   "Winter": [
+    [
+     {
+      "zh": "官方活动与奖励表",
+      "en": "Official events and rewards"
+     },
+     "https://forza.net/fh6playlists"
+    ],
+    [
+     {
+      "zh": "官方赛季公告",
+      "en": "Official series announcement"
+     },
+     "https://forza.net/news/forza-horizon-6-series-8"
+    ],
+    [
+     {
+      "zh": "冬季实机与逐项攻略",
+      "en": "Winter in-game objectives and route guide"
+     },
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/"
+    ],
+    [
+     {
+      "zh": "当周积分、任务与奖车",
+      "en": "Weekly points, tasks and reward cars"
+     },
+     "https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/"
     ]
    ]
   },
@@ -16302,7 +16657,16 @@
    "Red Road": "红色道路",
    "Bridge Underpasses": "桥下通道",
    "Utility Skills": "多用技术",
-   "Clean Showdown": "利落对决"
+   "Clean Showdown": "利落对决",
+   "Rallying Challenge": "拉力赛挑战",
+   "#CastleInTheSnow": "#雪中城",
+   "Holiday Spirit": "节庆狂飙",
+   "FCG Creative Clash Boardwalk": "FCG 创意对决栈道",
+   "Up to Snow Good": "雪中捣蛋",
+   "Not So Silent Nights": "不平安夜",
+   "Seaside Heights": "海滨高地",
+   "Main Street": "主路",
+   "Mistle-toe to toe Racing": "槲寄生对决"
   },
   "requirements": {
    "Bank a 10,000 point Skill Chain": "结算 10000 连续技术分",
@@ -16726,7 +17090,19 @@
    "Subaru - B 600 - score at least 90,000 points": "斯巴鲁 · B 600 · 漂移得分达到 90,000 分",
    "Subaru - B 600 - finish with at least 35 seconds remaining": "斯巴鲁 · B 600 · 冲过终点时至少剩余 35 秒",
    "Sports Utility Heroes - A Class (A 700)": "王牌 SUV · A 级（A 700）",
-   "Complete a Touge Showdown Championship": "完成一场山道对决锦标赛"
+   "Complete a Touge Showdown Championship": "完成一场山道对决锦标赛",
+   "Own and Drive the 2011 Subaru WRX STI → Earn 3 Ultimate Wreckage Skills in the 2011 Subaru WRX STI → Win a Dirt Race in the 2011 Subaru WRX STI → Earn 4 Stars at Danger Signs in the 2011 Subaru WRX STI": "拥有并驾驶 2011 斯巴鲁 WRX STI → 驾驶 2011 斯巴鲁 WRX STI 达成 3 次终极破坏技术 → 驾驶 2011 斯巴鲁 WRX STI 赢得一场泥地赛 → 驾驶 2011 斯巴鲁 WRX STI 在危险标志获得 4 星",
+   "Take a photo of any Porsche at Hirosaki Castle": "在弘前城拍摄一张任意保时捷的照片",
+   "Smash 15 Holiday Tree Collectibles at the Horizon Stadium": "在地平线体育场破坏 15 棵节日装饰树收藏品",
+   "Complete Twisted Knot’s EventLab in any B-class car (B 600). EventLab share code 744 293 782.": "驾驶任意 B 级车辆（上限 B 600）完成 Twisted Knot 创作的赛事。赛事分享码 744 293 782。",
+   "Total AWD - B Class (B 600)": "全品类 AWD · B 级（B 600）",
+   "Retro Super Saloons - B Class (B 600)": "复古超级轿车 · B 级（B 600）",
+   "Super Hot Hatch - B 600 - 01:10.000 or faster": "超高性能掀背车 · B 600 · 单圈 01:10.000 或更快",
+   "Super Hot Hatch - B 600 - 01:05.000 or faster": "超高性能掀背车 · B 600 · 单圈 01:05.000 或更快",
+   "Classic Muscle - C 500 - jump 393.7 ft (120.0 m)": "经典肌肉车 · C 500 · 跳跃 393.7 英尺（120.0 米）",
+   "Classic Muscle - C 500 - reach 105.0 mph (169.0 km/h)": "经典肌肉车 · C 500 · 通过速度达到 105.0 英里/时（169.0 公里/时）",
+   "Classic Muscle - C 500 - average 75.0 mph (120.7 km/h)": "经典肌肉车 · C 500 · 平均速度达到 75.0 英里/时（120.7 公里/时）",
+   "Mitsubishi - B Class (B 600)": "三菱 · B 级（B 600）"
   },
   "courses": {
    "Airfield Trail": "机场越野小径",
@@ -16909,7 +17285,10 @@
    "Street: Nachi Run, Hokubu Ascent, Okishinaimura Run": "街头竞速赛：那智山道赛、北部上坡赛、兴志内村山道赛",
    "Road: Coastline Sprint, Yukimi Circuit, Festival Sprint": "公路竞速赛：海岸线冲刺赛、雪见环道赛、嘉年华冲刺赛",
    "Dirt: Airfield Trail, Bamboo Forest Scramble, Ine Scramble": "泥地竞速赛：机场径道赛、竹林攀爬赛、伊根攀爬赛",
-   "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint": "公路竞速赛：四季彩冲刺赛、立山黑部冲刺赛、维纳斯冲刺赛"
+   "Road: Shikisai Sprint, Tateyama Kurobe Sprint, Venus Sprint": "公路竞速赛：四季彩冲刺赛、立山黑部冲刺赛、维纳斯冲刺赛",
+   "Cross Country: Wind Farm Cross Country, Soni Highlands Cross Country, Oka Cross Country Circuit": "越野竞速赛：风力发电场越野赛、曾尔高地越野赛、冈城越野环道赛",
+   "Street: Matsumi Climb, Minami Chase, Rainbow Bridge Descent": "街头竞速赛：六见爬坡赛、南区追逐赛、彩虹桥下坡赛",
+   "Road: Shirakawa Circuit, Shimanoyama Circuit, Narai-Juku Circuit": "公路竞速赛：白川环道赛、霜山环道赛、奈良井宿环道赛"
   },
   "kinds": {
    "Monthly Rivals": "每月劲敌",
@@ -17418,7 +17797,18 @@
    "With a Legend wristband, enter the online Trial in an A 700 Sports Utility Hero, such as the 2018 Porsche Cayenne Turbo. Win two team races against the Unbeatable Drivatars.": "取得传奇腕带，驾驶 A 700 的王牌 SUV，例如 2018 保时捷 Cayenne Turbo，参加线上终极考验。与队友战胜最高难度的 AI，三局两胜。",
    "Sports Day awards the Nissan Z NISMO used in the weekly challenge. The other events have their own vehicle restrictions.": "先完成「运动日」就能拿到每周挑战指定的日产 Z NISMO，其余活动按各自的车辆限制选车。",
    "Autumn offers 53 points including one Monthly Rivals point. A clean lap in the provided Datsun at Yukimi Circuit counts once per season. If you completed it in summer, that point is already included.": "秋季共有 53 分，其中包含每月劲敌的 1 分。驾驶指定的 Datsun 在雪见环道赛完成干净利落单圈，四季各记 1 分。如果夏季已经完成，秋季无需重跑。",
-   "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge. Smash it with any car.": "从曾尔环道赛向西出发，第一个路口右转。沿碎石路绕到农田北侧，顺土路上坡，登顶后左转，沿山脊开到梯田上方的宝箱处。驾驶任意车辆撞开即可。"
+   "Drive west from Soni Circuit. Take the first gravel road on the right and follow it around the north edge of the fields. Climb the dirt trail and turn left at the top to find the chest on the ridge. Smash it with any car.": "从曾尔环道赛向西出发，第一个路口右转。沿碎石路绕到农田北侧，顺土路上坡，登顶后左转，沿山脊开到梯田上方的宝箱处。驾驶任意车辆撞开即可。",
+   "Drive the 2011 Subaru WRX STI. Earn three Ultimate Wreckage Skills, win one dirt race, then earn four stars in total at Danger Signs. Repeating a jump counts.": "驾驶 2011 斯巴鲁 WRX STI，依次达成 3 次终极破坏技术、赢得 1 场泥地赛，再通过危险标志累计获得 4 星。可重复挑战同一跳台。",
+   "Select a B 600 Total AWD car, such as the 2018 Mercedes-Benz X-Class. Win the cross-country championship on total points across its three races.": "在全品类 AWD 中选车，例如调至 B 600 的 2018 梅赛德斯-奔驰 X-Class，完成三场越野赛并获得锦标赛总积分第一。",
+   "Enter a B 600 Retro Super Saloon, such as the 1990 Mercedes-Benz 190E 2.5-16 Evolution II. Take first on championship points across the three races.": "使用 B 600 的复古超级轿车，例如 1990 梅赛德斯-奔驰 190E 2.5-16 Evolution II，在三场比赛中取得锦标赛总积分第一。",
+   "Use any B-class car, including the Mercedes from the retro saloon championship. Finish the FCG Creative Clash Boardwalk event by Twisted Knot.": "使用任意 B 级车完成 Twisted Knot 的「FCG 创意对决栈道」，可沿用复古超级轿车锦标赛用过的奔驰。",
+   "Enter Horizon Stadium in any car and smash 15 Holiday Trees among the decorations inside.": "驾驶任意车辆进入地平线体育场，在场内的节日装饰中撞碎 15 棵节日装饰树。",
+   "Take any Porsche to Hirosaki Castle and photograph the car at the castle.": "驾驶任意保时捷到弘前城，在城堡范围内给车辆拍照。",
+   "Set a lap of 01:05.000 or faster at Soni Time Attack in a B 600 Super Hot Hatch, such as the 2013 Mercedes-Benz A 45 AMG.": "驾驶 B 600 的超高性能掀背车，例如 2013 梅赛德斯-奔驰 A 45 AMG，在曾尔计时赛跑出 01:05.000 或更快的单圈。",
+   "Use a C 500 Classic Muscle car, such as the 1979 Chevrolet Camaro Z28. Jump at least 120.0 m at Seaside Heights.": "使用 C 500 的经典肌肉车，例如 1979 雪佛兰 Camaro Z28，在海滨高地危险标志跳出至少 120.0 米。",
+   "With a Legend wristband, enter the Trial in a B 600 Mitsubishi such as the 2004 Lancer Evolution VIII MR. Help the team win two races against Unbeatable Drivatars.": "获得传奇腕带后，使用 B 600 的三菱参加终极考验，例如 2004 Lancer Evolution VIII MR。与队友配合，在无敌难度的智能车手队伍面前赢下两场比赛。",
+   "The 2011 Subaru WRX STI is the weekly challenge car. The B-class retro saloon used for Not So Silent Nights also qualifies for the EventLab.": "每周挑战使用 2011 斯巴鲁 WRX STI。「不平安夜」的 B 级复古超级轿车也能直接参加本周的 EventLab。",
+   "Winter offers 55 points, including one Monthly Rivals point. Complete a clean lap at Yukimi Circuit in the provided Datsun. A valid lap earlier in this series already counts for winter.": "冬季共有 55 分，其中包含每月劲敌的 1 分。驾驶指定的达特桑在雪见环道赛完成一个干净利落单圈即可。之前在本系列赛提交过有效圈速的玩家，冬季已自动获得这 1 分。"
   },
   "source": {
    "locale": "zh-CN",
@@ -17440,8 +17830,15 @@
      "https://forza.net/fh6playlists",
      "https://www.reddit.com/r/ForzaHorizon6/comments/1yhjpcn/fh6_series_8_autumn_festival_playlist_guide/",
      "https://www.reddit.com/r/forza/comments/1yhm59a/fh6_autumn_information_thread_series_8/",
-     "https://cdn.sanity.io/images/jr6fd40q/production/02c138752b6a057c09f062a32d5edaec2fa12d2c-835x1540.png"
-    ]
+     "https://cdn.sanity.io/images/jr6fd40q/production/02c138752b6a057c09f062a32d5edaec2fa12d2c-835x1540.png",
+     "https://www.reddit.com/r/ForzaHorizon6/comments/1yn2pad/fh6_series_8_winter_festival_playlist_guide/",
+     "https://www.reddit.com/r/ForzaHorizon/comments/1yn2pkd/fh6_series_8_winter_breakdown_and_rewards/"
+    ],
+    "winterEventLab": {
+     "original": "FCG Creative Clash Boardwalk",
+     "zh": "FCG 创意对决栈道",
+     "note": "Editorial translation of the player-created title. The author and EventLab share code identify the original event."
+    }
    }
   }
  },
@@ -26246,6 +26643,129 @@
      "note": {
       "zh": "完成可得 3 分。",
       "en": "Complete this event for 3 points."
+     }
+    }
+   },
+   "Winter": {
+    "Rallying Challenge": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Road Race": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-17"
+    },
+    "Clean Racing Skills": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-18"
+    },
+    "Drift Skills": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-19"
+    },
+    "Speed Skills": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-20"
+    },
+    "Rivals": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-21"
+    },
+    "Drift Attack": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-22"
+    },
+    "Drift Zone": {
+     "note": {
+      "zh": "完成可得 1 分。",
+      "en": "Complete this event for 1 point."
+     },
+     "date": "2026-12-23"
+    },
+    "#CastleInTheSnow": {
+     "note": {
+      "zh": "2 分，另获「圣诞快乐」汽车喇叭。",
+      "en": "2 points and the Merry Christmas car horn."
+     }
+    },
+    "Holiday Spirit": {
+     "note": {
+      "zh": "在体育场内撞碎 15 棵节日装饰树可得 3 分、1992 本田 NSX-R 及「节庆狂飙」徽章。",
+      "en": "Smash 15 decorated trees inside the stadium for 3 points, the 1992 Honda NSX-R and the Holiday Spirit badge."
+     }
+    },
+    "FCG Creative Clash Boardwalk": {
+     "note": {
+      "zh": "完成可得 5 分及「不要怀疑，全力以赴」快捷聊天。",
+      "en": "5 points and the “If in doubt, flat out” quick chat."
+     }
+    },
+    "Up to Snow Good": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Not So Silent Nights": {
+     "note": {
+      "zh": "完成可得 5 分。",
+      "en": "Complete this event for 5 points."
+     }
+    },
+    "Yukimi Time Attack": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Soni Time Attack": {
+     "note": {
+      "zh": "完成可得 3 分。",
+      "en": "Complete this event for 3 points."
+     }
+    },
+    "Seaside Heights": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Main Street": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Matsumi Curve": {
+     "note": {
+      "zh": "完成可得 2 分。",
+      "en": "Complete this event for 2 points."
+     }
+    },
+    "Mistle-toe to toe Racing": {
+     "note": {
+      "zh": "完成可得 10 分。",
+      "en": "Complete this event for 10 points."
      }
     }
    }
